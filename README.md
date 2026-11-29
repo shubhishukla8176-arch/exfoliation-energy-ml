@@ -52,10 +52,6 @@ python scripts/predict.py --output predictions.csv
 
 JARVIS-DFT `dft_3d` from NIST, field `exfoliation_energy` in meV/atom. Details and file hashes are in `data/README.md`.
 
-## License
-
-The code, notebooks and write-up are released under the MIT License, see `LICENSE`. The underlying data comes from JARVIS-DFT (NIST), so please follow their terms and cite their papers if you reuse it.
-
 ## References
 
 1. K. Choudhary, B. DeCost and F. Tavazza, Phys. Rev. Mater. 2, 083801 (2018).
