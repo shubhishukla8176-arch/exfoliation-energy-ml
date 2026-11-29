@@ -53,7 +53,7 @@ JARVIS-DFT `dft_3d` from NIST, field `exfoliation_energy` in meV/atom. Details a
 
 ## Acknowledgement
 
-I used Claude (Anthropic) to help organise this repository, write its documentation and draw the redrawn figures in `figures/poster/`. The data processing, modeling, analysis and report are my own work.
+I used Claude (Anthropic) to help organise this repository, write its documentation and redraw some of the result figures in `figures/poster/`. The data processing, modeling, analysis and report are my own work.
 
 ## References
 
