@@ -4,7 +4,7 @@ MASC 520 final project, University of Southern California. Shubhi Shukla.
 
 How much does 3D crystal structure tell us about exfoliation energy beyond chemical composition? This project compares composition-only, structure-only and combined descriptors on 813 JARVIS-DFT bulk crystals. A composition-grouped split keeps every stoichiometry on one side of the train and test boundary.
 
-![Parity and residuals for the selected model](figures/results/parity_and_residuals.png)
+![Parity and residuals for the selected model](figures/notebooks/09_grouped_test_diagnostics.png)
 
 ## Main results
 
@@ -26,8 +26,8 @@ notebooks/   Colab notebooks 01 to 10, run in order
 data/        Raw JARVIS data and the model-ready tables, with checksums
 models/      Selected pipeline (combined XGBoost)
 results/     Grouped validation, interpretation and EDA tables
-figures/     Redrawn result figures, notebook plots and EDA plots
-scripts/     Redraw the figures and predict with the saved model
+figures/     Plots saved by the notebooks
+scripts/     Predict with the saved model
 report/      Final report (PDF)
 ```
 
@@ -35,7 +35,6 @@ report/      Final report (PDF)
 
 ```
 pip install -r requirements.txt
-python scripts/make_figures.py      # redraws figures/results/ from the saved results
 python scripts/predict.py --output predictions.csv
 ```
 
