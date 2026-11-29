@@ -1,55 +1,60 @@
-# Machine Learning Prediction of Exfoliation Energy in 3D Bulk Crystals
+# Composition vs Crystal Structure for Exfoliation Energy
 
-### MASC 520 Project
+MASC 520 final project, University of Southern California. Shubhi Shukla.
 
-## About the Project
+How much does 3D crystal structure tell us about exfoliation energy beyond chemical composition? This project compares composition-only, structure-only and combined descriptors on 813 JARVIS-DFT bulk crystals. A composition-grouped split keeps every stoichiometry on one side of the train and test boundary.
 
-Exfoliation energy is an important property when studying layered materials because it gives an idea of how much energy is required to separate layers from a bulk crystal.
+![Parity and residuals for the selected model](figures/poster/parity_and_residuals.png)
 
-In this project, I aim to use machine learning to study how the chemical composition and crystal structure of bulk materials are related to their exfoliation energy.
+## Main results
 
-The main focus is to understand whether information about the 3D crystal structure can improve predictions beyond what can be achieved using chemical composition alone.
+| Quantity | Value |
+|---|---|
+| Selected model (grouped 5-fold CV) | Combined XGBoost |
+| Test R² | 0.4089 |
+| Test MAE | 42.37 meV/atom |
+| Test RMSE | 84.07 meV/atom |
+| XGBoost MAE drop from adding structure | 16.7% (50.84 to 42.37) |
+| Share of test squared error from the worst crystal (ZrN2) | 41.9% |
 
-## What I Plan to Investigate
+Structure-only random forest scored slightly higher on the test set (R² 0.4348), so combining descriptors is not always better. These come from one grouped split and the test set was inspected during development, so treat them as an internal benchmark. See `results/` and the report for the full tables.
 
-The project will compare three different ways of representing materials:
+## Repository layout
 
-1. **Composition-based features:** Information about the elements present in a material and their properties.
-2. **Structure-based features:** Information about the crystal structure, such as lattice geometry, volume and atomic arrangements.
-3. **Combined features:** A combination of chemical composition and structural information.
+```
+notebooks/   Colab notebooks 01 to 10, run in order
+data/        Raw JARVIS data and the model-ready tables, with checksums
+models/      Selected pipeline (combined XGBoost)
+results/     Grouped validation, interpretation and EDA tables
+figures/     Poster figures, notebook plots and EDA plots
+scripts/     Redraw the figures and predict with the saved model
+poster/      Symposium poster (PowerPoint)
+report/      Final report (PDF)
+```
 
-By comparing these approaches, I hope to understand the contribution of each type of information to the prediction of exfoliation energy.
+## Quick start
 
-## Dataset
+```
+pip install -r requirements.txt
+python scripts/make_figures.py      # redraws figures/poster/ from the saved results
+python scripts/predict.py --output predictions.csv
+```
 
-The data will be obtained from **JARVIS-DFT**, a database maintained by the National Institute of Standards and Technology (NIST).
+`predict.py` applies the saved pipeline to the model-ready table. Those rows include training materials, so the output is not a new test evaluation. The held-out split is in `results/grouped_validation/grouped_split.csv`.
 
-The dataset will be inspected and processed to identify suitable materials with available exfoliation energy values and the corresponding crystal structures.
+## Reproducing the analysis
 
-## Approach
+1. Put the data in Google Drive as `MyDrive/MASC520_Project`, or change `project_folder` in each notebook.
+2. Open the notebooks in Google Colab and run them in numeric order. See `notebooks/README.md`.
+3. Package versions used are in `requirements.txt`.
 
-The work will follow these main steps:
+## Data
 
-1. Collect and inspect the relevant data from JARVIS-DFT.
-2. Clean and prepare the dataset.
-3. Generate chemical composition descriptors.
-4. Extract relevant crystal structure descriptors.
-5. Develop and compare machine learning models.
-6. Evaluate model performance using appropriate metrics.
-7. Analyse the results to understand the importance of composition and structural features.
+JARVIS-DFT `dft_3d` from NIST, field `exfoliation_energy` in meV/atom. Details and file hashes are in `data/README.md`.
 
-## Tools and Libraries
+## References
 
-The project will mainly use Python and the following libraries:
-
-- Pandas and NumPy for data handling.
-- Matminer and Pymatgen for material descriptors.
-- Scikit-learn for machine learning.
-- XGBoost, if suitable for the dataset.
-- Matplotlib for visualisation.
-- SHAP, where appropriate, for model interpretation.
-
-## Expected Outcome
-
-The goal is to compare the predictive performance of composition-based, structure-based and combined models. This comparison should help clarify how much additional predictive information crystal structure provides when estimating exfoliation energy.
-
+1. K. Choudhary, B. DeCost and F. Tavazza, Phys. Rev. Mater. 2, 083801 (2018).
+2. Z. Wan and Q.-D. Wang, J. Phys. Chem. Lett. 12, 11470 (2021).
+3. M. T. Vahdat, K. V. Agrawal and G. Pizzi, Mach. Learn. Sci. Technol. 3 (2022).
+4. K. Choudhary et al., npj Comput. Mater. 6, 173 (2020).

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: Decoding the Role of Chemical Composition and Crystal Structure on Exfoliation Energy in 3D Bulk Crystals Using Machine Learning
+authors:
+  - family-names: Shukla
+    given-names: Shubhi
+    affiliation: University of Southern California
+type: software
+repository-code: https://github.com/shubhishukla8176-arch/exfoliation-energy-ml

@@ -1,0 +1,13 @@
+Dataset,Model,CV_R2,CV_R2_STD,CV_MAE,CV_RMSE,Train_R2,Best_parameters
+Combined,XGBoost,0.38164023588122387,0.12331487316021639,40.63937892843124,87.64180662609252,0.9876100770840764,"{""model__subsample"": 1.0, ""model__reg_lambda"": 1.0, ""model__n_estimators"": 500, ""model__min_child_weight"": 1, ""model__max_depth"": 5, ""model__learning_rate"": 0.02, ""model__colsample_bytree"": 0.6}"
+Structure-only,Random Forest,0.3575087067927834,0.12467277868227405,43.599505956529505,89.1628818042232,0.9125908185368985,"{""model__n_estimators"": 300, ""model__min_samples_leaf"": 1, ""model__max_features"": 0.5, ""model__max_depth"": 20}"
+Combined,Random Forest,0.32821418295582816,0.09189903357942182,44.45985958346522,91.4508887502623,0.8355594140625969,"{""model__n_estimators"": 200, ""model__min_samples_leaf"": 2, ""model__max_features"": 0.8, ""model__max_depth"": null}"
+Structure-only,XGBoost,0.32784340865090067,0.10780657827463083,44.04948279868914,91.39377207098805,0.963872547288557,"{""model__subsample"": 1.0, ""model__reg_lambda"": 1.0, ""model__n_estimators"": 500, ""model__min_child_weight"": 1, ""model__max_depth"": 5, ""model__learning_rate"": 0.02, ""model__colsample_bytree"": 0.6}"
+Combined,Ridge,0.25547052048443575,0.0949422941886997,54.25632596650537,96.30397217194191,0.6638830416262687,"{""model__alpha"": 123.28467394420659}"
+Composition-only,XGBoost,0.2451294701381223,0.18269310703452785,46.903036939313424,96.7695156889352,0.9621845513871798,"{""model__subsample"": 1.0, ""model__reg_lambda"": 1.0, ""model__n_estimators"": 500, ""model__min_child_weight"": 1, ""model__max_depth"": 5, ""model__learning_rate"": 0.02, ""model__colsample_bytree"": 0.6}"
+Composition-only,Random Forest,0.24314218262975276,0.13809694777551165,48.125955524345414,97.20167002780292,0.8889989562768378,"{""model__n_estimators"": 200, ""model__min_samples_leaf"": 1, ""model__max_features"": 0.5, ""model__max_depth"": null}"
+Structure-only,Ridge,0.24300641257084682,0.1725550056118909,56.727487923343304,97.00288924007539,0.3320804105657057,"{""model__alpha"": 23.10129700083158}"
+Composition-only,Ridge,0.15527423050692574,0.06905507065280508,55.65217500485669,102.54113596725247,0.47250801900648254,"{""model__alpha"": 657.9332246575682}"
+Composition-only,Mean Baseline,-0.0038116861535570923,0.0028495442955737715,62.32823624393219,111.66775404225658,,{}
+Structure-only,Mean Baseline,-0.0038116861535570923,0.0028495442955737715,62.32823624393219,111.66775404225658,,{}
+Combined,Mean Baseline,-0.0038116861535570923,0.0028495442955737715,62.32823624393219,111.66775404225658,,{}

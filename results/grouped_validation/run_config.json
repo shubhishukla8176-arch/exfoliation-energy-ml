@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "test_group_fraction": 0.2,
+  "folds": 5,
+  "candidates_per_model": 12,
+  "selection_metric": "mean_grouped_validation_r2",
+  "input_sha256": {
+    "composition_only.csv": "2e658b0e81d010db4599a496f6d1f2b77a7c90eccf978e8238663dcd03410128",
+    "structure_only.csv": "e327ba809c6eccf6e5cc0683e08467fc98657ff53d919c41597f71bf6d05c389",
+    "combined_features.csv": "5e3a27875bb4d2321a0a657c2168ec4ca1b1e998b171b53ec15ee038100f12cd"
+  },
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0"
+  },
+  "python": "3.13.18",
+  "energy_units": "meV/atom (JARVIS reported target scale)",
+  "removed_column": "weighted_coordination_mean",
+  "test_previously_inspected": true,
+  "validation": "GroupShuffleSplit outer holdout, GroupKFold inner tuning",
+  "grouping": "Rational reconstruction of elemental fractions; denominator<=10000; absolute tolerance 1e-8",
+  "dataset_informed_previous_experiments": true,
+  "analysis": "revised periodic-image-aware neighbor descriptors",
+  "original_result_folder": "/content/drive/MyDrive/MASC520_Project/ml_results/09_grouped_20261118T100657_306391Z",
+  "data_folder": "/content/drive/MyDrive/MASC520_Project/ml_results/09_grouped_corrected_20261118T111147_080917Z/corrected_model_ready_data",
+  "original_input_sha256": {
+    "composition_only.csv": "89ed567f4e4730973d212cb4395fc3fa201b9b326600e3bc75c0237c16060816",
+    "structure_only.csv": "f312964e10a8200a51af0a7f6c15fea4795d5f813246e4ba7015c9e911b8b446",
+    "combined_features.csv": "2926c240cfe22efc1d38a75bdbf6c9063e0391222398d2bb4490cd917091508f"
+  },
+  "raw_json_sha256": "df25ee893bdcd72b49247d7b8f85f6eb8a5bfdc80efff1d94b1443622dc79f63",
+  "descriptor_versions": {
+    "pymatgen": "2026.10.24",
+    "jarvis-tools": "2026.6.12"
+  }
+}
