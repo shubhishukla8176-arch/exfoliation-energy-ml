@@ -1,7 +1,7 @@
-"""Redraw the poster figures from the saved data and results (no model training).
+"""Redraw the result figures from the saved data and results (no model training).
 
 Run from the repository root with  python scripts/make_figures.py
-Writes 300 dpi PNG files to figures/poster/.
+Writes 300 dpi PNG files to figures/results/.
 """
 from pathlib import Path
 import numpy as np
@@ -11,7 +11,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "figures" / "poster"
+OUT = ROOT / "figures" / "results"
 OUT.mkdir(parents=True, exist_ok=True)
 
 BLUE, ORANGE, GREEN, CRIMSON = "#3A73B0", "#D08F3A", "#3C8D6E", "#BE1C33"
