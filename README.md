@@ -42,12 +42,14 @@ python scripts/predict.py --output predictions.csv
 
 ## Reproducing the analysis
 
-1. Put the data in Google Drive as `MyDrive/MASC520_Project`, or change `project_folder` in each notebook.
-2. Open the notebooks in Google Colab and run them in numeric order. See `notebooks/README.md`.
-3. Or open `notebooks/00_run_all_in_colab.ipynb`, which runs notebooks 09 and 10 by default (set `ONLY_STEPS = None` for 06 to 10, or `FULL_REBUILD = True` with `ONLY_STEPS = None` for 01 to 10), copies the newest results to `results_latest/` in Drive and compares them with the report.
-4. Package versions used are in `requirements.txt`.
+The notebooks run in Google Colab and read and write `MyDrive/MASC520_Project`.
 
-The runner expects the Drive folder to hold the notebooks in `notebooks/` and the data and result folders at the top level, which is how the notebooks read and write them.
+1. Create that folder in Google Drive. Put `notebooks/` in it, and put the data and result folders at the top level (`model_ready_data/`, `composition_features/`, `structure_features/`, `eda_results/`, `ml_results/` and the raw JSON and metadata files). The tables are in `data/` here.
+2. Open `notebooks/00_run_all_in_colab.ipynb` and choose Run all. By default it runs notebooks 09 and 10, the final results. Set `ONLY_STEPS = None` for 06 to 10, or also `FULL_REBUILD = True` for 01 to 10.
+3. The last cell compares the Combined XGBoost test scores with the report. It printed R² 0.4089, MAE 42.37 and RMSE 84.07 on a fresh Colab run.
+4. To run the notebooks one by one, see `notebooks/README.md`. Package versions are in `requirements.txt`.
+
+Plot colours can differ between Colab versions. The numbers do not change.
 
 ## Data
 
