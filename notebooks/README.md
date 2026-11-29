@@ -16,3 +16,5 @@ Run in numeric order in Google Colab. Each one mounts Google Drive and reads or 
 | 10 | corrected_model_interpretation | Error analysis and permutation importance | `results/interpretation/` |
 
 Notebooks 09 and 10 are the final versions used in the report. The periodic-image correction changed four materials and moved the combined XGBoost test R² from 0.4865 to 0.4089 (see `results/grouped_validation/original_vs_corrected_comparison.csv`).
+
+`00_run_all_in_colab.ipynb` runs the numbered notebooks in order from Drive and checks the result against the report (Combined XGBoost, test R2 0.4089, MAE 42.37).
