@@ -1,9 +1,37 @@
-# Notebook and Python noise
-.ipynb_checkpoints/
+# Python
 __pycache__/
-*.pyc
-.DS_Store
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
 
-# Very large model files (the selected pipeline in models/ is small and tracked)
-models/grouped_tuned_models.joblib
+# Jupyter and Colab
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*~
+*.swp
+
+# Office lock files that appear while a file is open
+~$*
+.~lock.*#
+
+# Zips and local scratch work
 *.zip
+scratch/
+tmp/
+predictions.csv
+
+# The file with all twelve tuned models is about 35 MB, so it stays out of git.
+# The selected pipeline in models/ is small and is tracked. Re-run notebook 09
+# if you want the big file back.
+models/grouped_tuned_models.joblib
