@@ -26,9 +26,8 @@ notebooks/   Colab notebooks 01 to 10, run in order
 data/        Raw JARVIS data and the model-ready tables, with checksums
 models/      Selected pipeline (combined XGBoost)
 results/     Grouped validation, interpretation and EDA tables
-figures/     Poster figures, notebook plots and EDA plots
+figures/     Redrawn result figures, notebook plots and EDA plots
 scripts/     Redraw the figures and predict with the saved model
-poster/      Symposium poster (PowerPoint)
 report/      Final report (PDF)
 ```
 
@@ -51,6 +50,10 @@ python scripts/predict.py --output predictions.csv
 ## Data
 
 JARVIS-DFT `dft_3d` from NIST, field `exfoliation_energy` in meV/atom. Details and file hashes are in `data/README.md`.
+
+## Acknowledgement
+
+I used Claude (Anthropic) to help organise this repository, write its documentation and draw the redrawn figures in `figures/poster/`. The data processing, modeling, analysis and report are my own work.
 
 ## References
 
