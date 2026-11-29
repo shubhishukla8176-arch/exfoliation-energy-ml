@@ -1,0 +1,55 @@
+Feature 1,Feature 2,Absolute correlation
+magpie_MagpieData minimum NsValence,magpie_MagpieData range NsValence,1.0000000000000004
+magpie_MagpieData maximum NsUnfilled,magpie_MagpieData range NsUnfilled,1.0
+magpie_MagpieData maximum GSmagmom,magpie_MagpieData range GSmagmom,1.0
+coordination_mean,weighted_coordination_mean,1.0
+magpie_MagpieData maximum NfUnfilled,magpie_MagpieData range NfUnfilled,1.0
+magpie_MagpieData maximum NdUnfilled,magpie_MagpieData range NdUnfilled,1.0
+stoich_7-norm,stoich_10-norm,0.9994060134484799
+magpie_MagpieData maximum Number,magpie_MagpieData maximum AtomicWeight,0.9991983480148976
+stoich_5-norm,stoich_7-norm,0.9989203882135841
+magpie_MagpieData mean Number,magpie_MagpieData mean AtomicWeight,0.9989114639999491
+magpie_MagpieData mode Number,magpie_MagpieData mode AtomicWeight,0.9987827266553393
+magpie_MagpieData minimum Number,magpie_MagpieData minimum AtomicWeight,0.9982188646960154
+magpie_MagpieData range Number,magpie_MagpieData range AtomicWeight,0.9975470808053897
+magpie_MagpieData avg_dev Number,magpie_MagpieData avg_dev AtomicWeight,0.9974168634615267
+stoich_5-norm,stoich_10-norm,0.9967499142687882
+stoich_3-norm,stoich_5-norm,0.9945155323330926
+stoich_2-norm,stoich_3-norm,0.9930555193010434
+magpie_MagpieData maximum NfValence,magpie_MagpieData range NfValence,0.9904603017032921
+stoich_3-norm,stoich_7-norm,0.9888230122740231
+magpie_MagpieData mean NfUnfilled,magpie_MagpieData avg_dev NfUnfilled,0.9869591733685238
+magpie_MagpieData maximum NfUnfilled,magpie_MagpieData avg_dev NfUnfilled,0.9857858918994266
+magpie_MagpieData range NfUnfilled,magpie_MagpieData avg_dev NfUnfilled,0.9857858918994266
+magpie_MagpieData mean GSmagmom,magpie_MagpieData avg_dev GSmagmom,0.9851795387696521
+magpie_MagpieData minimum MendeleevNumber,magpie_MagpieData range MendeleevNumber,0.9847658881524562
+stoich_3-norm,stoich_10-norm,0.9834681020264764
+magpie_MagpieData minimum Column,magpie_MagpieData range Column,0.9827966480085282
+stoich_2-norm,stoich_5-norm,0.9759287654171669
+magpie_MagpieData range NfValence,magpie_MagpieData avg_dev NfValence,0.9741683945525086
+magpie_MagpieData range GSbandgap,magpie_MagpieData avg_dev GSbandgap,0.9734269198193273
+magpie_MagpieData maximum GSbandgap,magpie_MagpieData range GSbandgap,0.9718759095091389
+magpie_MagpieData mean NdUnfilled,magpie_MagpieData avg_dev NdUnfilled,0.97124210356702
+magpie_MagpieData range NdUnfilled,magpie_MagpieData avg_dev NdUnfilled,0.9699199766365043
+magpie_MagpieData maximum NdUnfilled,magpie_MagpieData avg_dev NdUnfilled,0.9699199766365043
+magpie_MagpieData maximum NUnfilled,magpie_MagpieData range NUnfilled,0.9693286756742602
+magpie_MagpieData mode Number,magpie_MagpieData mode Row,0.9689900720261916
+magpie_MagpieData maximum NsUnfilled,magpie_MagpieData avg_dev NsUnfilled,0.9688472082423126
+magpie_MagpieData range NsUnfilled,magpie_MagpieData avg_dev NsUnfilled,0.9688472082423126
+stoich_2-norm,stoich_7-norm,0.9658839920980442
+magpie_MagpieData range NsValence,magpie_MagpieData avg_dev NsValence,0.9649060388986196
+magpie_MagpieData minimum NsValence,magpie_MagpieData avg_dev NsValence,0.9649060388986196
+magpie_MagpieData maximum NfValence,magpie_MagpieData avg_dev NfValence,0.9648744150044024
+magpie_MagpieData mean Number,magpie_MagpieData mean Row,0.9642801882024742
+nearest_neighbor_distance_mean,nearest_neighbor_distance_min,0.9633841481648447
+magpie_MagpieData maximum GSmagmom,magpie_MagpieData avg_dev GSmagmom,0.9605846902573604
+magpie_MagpieData range GSmagmom,magpie_MagpieData avg_dev GSmagmom,0.9605846902573604
+magpie_MagpieData range NdValence,magpie_MagpieData avg_dev NdValence,0.9595950213915243
+magpie_MagpieData mode AtomicWeight,magpie_MagpieData mode Row,0.9585121436137187
+stoich_2-norm,stoich_10-norm,0.957713911288895
+magpie_MagpieData range NfUnfilled,magpie_MagpieData mean NfUnfilled,0.9560805913826429
+magpie_MagpieData maximum NfUnfilled,magpie_MagpieData mean NfUnfilled,0.9560805913826429
+magpie_MagpieData mean AtomicWeight,magpie_MagpieData mean Row,0.95340909045674
+magpie_MagpieData range NUnfilled,magpie_MagpieData avg_dev NUnfilled,0.9532697965303027
+magpie_MagpieData minimum Number,magpie_MagpieData minimum Row,0.9510121111088311
+magpie_MagpieData range GSvolume_pa,magpie_MagpieData avg_dev GSvolume_pa,0.9500725711315557

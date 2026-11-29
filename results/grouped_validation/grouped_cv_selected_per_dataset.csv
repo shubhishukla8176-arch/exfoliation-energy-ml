@@ -1,0 +1,4 @@
+Dataset,Model,CV_R2,CV_R2_STD,CV_MAE,CV_RMSE,Train_R2,Best_parameters
+Combined,XGBoost,0.38164023588122387,0.12331487316021639,40.63937892843124,87.64180662609252,0.9876100770840764,"{""model__subsample"": 1.0, ""model__reg_lambda"": 1.0, ""model__n_estimators"": 500, ""model__min_child_weight"": 1, ""model__max_depth"": 5, ""model__learning_rate"": 0.02, ""model__colsample_bytree"": 0.6}"
+Structure-only,Random Forest,0.3575087067927834,0.12467277868227405,43.599505956529505,89.1628818042232,0.9125908185368985,"{""model__n_estimators"": 300, ""model__min_samples_leaf"": 1, ""model__max_features"": 0.5, ""model__max_depth"": 20}"
+Composition-only,XGBoost,0.2451294701381223,0.18269310703452785,46.903036939313424,96.7695156889352,0.9621845513871798,"{""model__subsample"": 1.0, ""model__reg_lambda"": 1.0, ""model__n_estimators"": 500, ""model__min_child_weight"": 1, ""model__max_depth"": 5, ""model__learning_rate"": 0.02, ""model__colsample_bytree"": 0.6}"

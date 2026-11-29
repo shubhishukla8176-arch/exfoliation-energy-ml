@@ -1,18 +1,9 @@
-
-# Downloaded datasets
-data/
-*.json
-*.csv
-
-# Python temporary files
+# Notebook and Python noise
+.ipynb_checkpoints/
 __pycache__/
 *.pyc
+.DS_Store
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# Environment files
-.env
-
-# Temporary outputs
-*.log
+# Very large model files (the selected pipeline in models/ is small and tracked)
+models/grouped_tuned_models.joblib
+*.zip

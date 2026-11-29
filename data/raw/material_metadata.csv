@@ -1,0 +1,814 @@
+jid,formula,typ,dimensionality,reference,exfoliation_energy
+JVASP-10,VSe2,bulk,2D-bulk,mp-694,83.78
+JVASP-60702,PdSe8Cl2,bulk,2D-bulk,mp-567437,88.81
+JVASP-28397,SiS,bulk,2D-bulk,mp-1023900,0.03
+JVASP-3534,BiClO,bulk,intercalated ion,mp-22939,71.05
+JVASP-323,TiS2,bulk,2D-bulk,mp-558110,89.57
+JVASP-28353,CoTe2,bulk,2D-bulk,mp-1009641,166.89
+JVASP-5485,CdI2,bulk,2D-bulk,mp-28248,84.26
+JVASP-60703,HgI2,bulk,2D-bulk,mp-567471,132.27
+JVASP-5065,CaMnSi,bulk,intercalated ion,mp-21096,168.46
+JVASP-4510,ScPS4,bulk,2D-bulk,mp-6999,66.63
+JVASP-5503,TeAuCl7,bulk,0D-bulk,mp-28330,87.01
+JVASP-26,P,bulk,intercalated ion,mp-blackP,111.62
+JVASP-589,TaSe2,bulk,2D-bulk,mp-11324,96.41
+JVASP-3753,VClO,bulk,2D-bulk,mp-25118,39.04
+JVASP-22648,Ag2Se,bulk,3D-bulk,mp-568971,194.31
+JVASP-12049,YBrO,bulk,2D-bulk,mp-754031,37.02
+JVASP-4603,MnPS3,bulk,2D-bulk,mp-8613,66.61
+JVASP-22560,K2PdO2,bulk,2D-bulk,mp-540584,847.99
+JVASP-75,WSe2,bulk,2D-bulk,mp-1821,79.63
+JVASP-12019,CoO2,bulk,2D-bulk,mp-556750,1.66
+JVASP-28357,VS2,bulk,2D-bulk,mp-1013525,69.43
+JVASP-2026,NiBr2,bulk,2D-bulk,mp-27637,73.59
+JVASP-4606,ScAgP2S6,bulk,2D-bulk,mp-8616,69.56
+JVASP-161,PbI2,bulk,2D-bulk,mp-22883,87.36
+JVASP-4216,SiAs,bulk,2D-bulk,mp-1863,71.43
+JVASP-12050,MgRe2O8,bulk,2D-bulk,mp-754311,70.61
+JVASP-12013,CrGeTe3,bulk,2D-bulk,mp-541449,89.47
+JVASP-3831,IrCl3,bulk,2D-bulk,mp-27666,73.51
+JVASP-4609,MnPSe3,bulk,2D-bulk,mp-8695,73.91
+JVASP-12163,CaPbI4,bulk,intercalated ion,mp-754540,85.36
+JVASP-12110,HfNCl,bulk,2D-bulk,mp-541911,35.23
+JVASP-12014,ZrBrN,bulk,2D-bulk,mp-541912,36.73
+JVASP-3837,InClO,bulk,2D-bulk,mp-27702,40.04
+JVASP-3840,InBrO,bulk,2D-bulk,mp-27703,41.81
+JVASP-14999,NbS2,bulk,2D-bulk,mp-2648,1.92
+JVASP-5173,PbI2,bulk,2D-bulk,mp-22893,88.93
+JVASP-28362,C3N,bulk,2D-bulk,mp-1014298,84.59
+JVASP-12111,CrPS4,bulk,2D-bulk,mp-542096,72.2
+JVASP-12164,YBr3,bulk,2D-bulk,mp-754815,77.18
+JVASP-3537,TeRhCl,bulk,2D-bulk,mp-22945,93.95
+JVASP-3843,KTlO,bulk,intercalated ion,mp-27716,110.68
+JVASP-5533,Sc2NCl2,bulk,2D-bulk,mp-28480,40.87
+JVASP-3846,BPS4,bulk,1D-bulk,mp-27724,82.4
+JVASP-5347,ZrCl,bulk,2D-bulk,mp-27440,52.19
+JVASP-12015,PdSeO3,bulk,2D-bulk,mp-545482,76.13
+JVASP-28366,In2Se3,bulk,2D-bulk,mp-1017565,52.73
+JVASP-3543,BaIF,bulk,intercalated ion,mp-22951,83.86
+JVASP-5353,AlPS4,bulk,1D-bulk,mp-27462,83.99
+JVASP-3849,AuI,bulk,2D-bulk,mp-27725,88.81
+JVASP-12165,NdIO,bulk,2D-bulk,mp-755336,50.76
+JVASP-12112,ScBrO,bulk,2D-bulk,mp-546279,39.95
+JVASP-12166,HoBrO,bulk,2D-bulk,mp-755565,37.43
+JVASP-5359,ScCl,bulk,2D-bulk,mp-27507,51.95
+JVASP-4741,LuPb2,bulk,3D-bulk,mp-11493,226.22
+JVASP-3855,RhCl3,bulk,2D-bulk,mp-27770,71.89
+JVASP-335,TiTe2,bulk,2D-bulk,mp-1907,109.77
+JVASP-3552,PbClF,bulk,intercalated ion,mp-22964,92.22
+JVASP-86924,ZrTe5,bulk,2D-bulk,mp-605,89.2
+JVASP-601,Te2Rh,bulk,2D-bulk,mp-228,200.25
+JVASP-1963,BiTeI,bulk,2D-bulk,mp-22965,103.58
+JVASP-5260,Bi2TeI,bulk,2D-bulk,mp-23435,43.94
+JVASP-12082,AlPd5I2,bulk,2D-bulk,mp-27393,50.01
+JVASP-3675,ReAg2Cl6,bulk,2D-bulk,mp-23472,86.92
+JVASP-228,MoS2,bulk,2D-bulk,mp-558544,89.43
+JVASP-3339,KAgSe,bulk,intercalated ion,mp-16236,101.49
+JVASP-12148,CoSe,bulk,2D-bulk,mp-604908,106.02
+JVASP-3747,CrClO,bulk,2D-bulk,mp-24905,38.93
+JVASP-12167,ErClO,bulk,2D-bulk,mp-755689,40.42
+JVASP-22529,CaClF,bulk,intercalated ion,mp-27546,75.82
+JVASP-12037,MnSe,bulk,2D-bulk,mp-604910,81.84
+JVASP-12051,BiOF,bulk,2D-bulk,mp-759883,87.05
+JVASP-5362,As4S3,bulk,0D-bulk,mp-27543,93.98
+JVASP-12083,NiI2,bulk,2D-bulk,mp-27638,81.67
+JVASP-329,TiSe,bulk,2D-bulk,mp-13152,95.66
+JVASP-3891,TiBrN,bulk,2D-bulk,mp-27849,41.27
+JVASP-5269,BiSI,bulk,1D-bulk,mp-23514,221.48
+JVASP-14166,Ta2PdS6,bulk,2D-bulk,mp-8435,85.62
+JVASP-4295,SN,bulk,1D-bulk,mp-235,96.4
+JVASP-5824,Ta3SBr7,bulk,2D-bulk,mp-31015,87.8
+JVASP-3414,InS,bulk,3D-bulk,mp-19795,250.75
+JVASP-12119,CrAgP2S6,bulk,2D-bulk,mp-557592,65.55
+JVASP-3894,TiNCl,bulk,2D-bulk,mp-27850,39.4
+JVASP-28373,AuN2,bulk,2D-bulk,mp-1018648,145.47
+JVASP-43561,LiFeF4,bulk,intercalated ion,mp-776710,124.62
+JVASP-5176,CuBr,bulk,2D-bulk,mp-22917,75.37
+JVASP-86706,MoCl3,bulk,2D-bulk,mp-568394,70.2
+JVASP-3897,RhBr3,bulk,2D-bulk,mp-27871,80.67
+JVASP-12038,AlHO2,bulk,2D-bulk,mp-625055,68.47
+JVASP-4298,SN,bulk,0D-bulk,mp-236,94.56
+JVASP-28375,HoSI,bulk,2D-bulk,mp-1018731,55.48
+JVASP-3567,BiIO,bulk,intercalated ion,mp-22987,52.17
+JVASP-18938,Tb2C,bulk,2D-bulk,mp-692,369.78
+JVASP-1417,SrO2,bulk,intercalated ion,mp-2697,216.9
+JVASP-12125,ZnWO4,bulk,2D-bulk,mp-561591,140.22
+JVASP-603,SiTe2,bulk,2D-bulk,mp-2755,92.34
+JVASP-2196,SnF4,bulk,2D-bulk,mp-2706,107.37
+JVASP-12137,Bi2Pt,bulk,2D-bulk,mp-569581,250.89
+JVASP-5281,SiH4,bulk,0D-bulk,mp-23739,39.65
+JVASP-12025,CoI2,bulk,2D-bulk,mp-569610,85.11
+JVASP-22677,CaO2,bulk,intercalated ion,mp-634859,144.39
+JVASP-2169,GeS,bulk,2D-bulk,mp-2242,132.33
+JVASP-3903,Bi2Te2S,bulk,intercalated ion,mp-27910,67.68
+JVASP-3594,SrIF,bulk,intercalated ion,mp-23046,55.35
+JVASP-3780,LuSBr,bulk,2D-bulk,mp-27246,58.96
+JVASP-3906,CdBr2,bulk,2D-bulk,mp-27934,76.01
+JVASP-12172,CrP2S7,bulk,2D-bulk,mp-768680,57.61
+JVASP-3600,ZrIN,bulk,2D-bulk,mp-23052,45.26
+JVASP-12174,CoTeO4,bulk,2D-bulk,mp-771247,69.91
+JVASP-12153,YCBr,bulk,2D-bulk,mp-643367,39.44
+JVASP-2020,NiCl2,bulk,2D-bulk,mp-27396,66.03
+JVASP-3792,IrBr3,bulk,2D-bulk,mp-27397,81.29
+JVASP-3615,NdBrO,bulk,2D-bulk,mp-23068,64.71
+JVASP-68933,WS2,bulk,2D-bulk,WS21T,82.26
+JVASP-1423,AuSe,bulk,2D-bulk,mp-2793,165.9
+JVASP-3621,BiBrO,bulk,intercalated ion,mp-23072,56.42
+JVASP-4849,AlN,bulk,3D-bulk,mp-13178,499.21
+JVASP-60771,CoO2,bulk,2D-bulk,mp-782689,63.39
+JVASP-60623,Ge3Sb2O9,bulk,2D-bulk,mp-17708,154.11
+JVASP-60627,UTe3,bulk,2D-bulk,mp-22231,59.59
+JVASP-60631,ScHCl,bulk,2D-bulk,mp-24081,34.81
+JVASP-5188,PbIF,bulk,2D-bulk,mp-22969,55.68
+JVASP-5839,AlSiTe3,bulk,2D-bulk,mp-31220,81.93
+JVASP-131,SnS2,bulk,2D-bulk,mp-1170,83.28
+JVASP-29262,Bi2SeO5,bulk,2D-bulk,mp-29839,46.45
+JVASP-81,GaSe,bulk,2D-bulk,mp-1943,58.42
+JVASP-3807,TmIO,bulk,2D-bulk,mp-27439,47.14
+JVASP-1981,ZrCl2,bulk,2D-bulk,mp-23162,69.38
+JVASP-1984,HgBr,bulk,3D-bulk,mp-23177,397.09
+JVASP-3810,YCl3,bulk,2D-bulk,mp-27455,68.89
+JVASP-5365,CrCl3,bulk,2D-bulk,mp-27630,69.52
+JVASP-596,TaSe2,bulk,2D-bulk,mp-8954,83.68
+JVASP-3816,PI3,bulk,0D-bulk,mp-27529,184.6
+JVASP-249,NiSe,bulk,2D-bulk,mp-571033,130.85
+JVASP-1285,BaO2,bulk,intercalated ion,mp-1105,274.29
+JVASP-3630,BI3,bulk,0D-bulk,mp-23189,154.54
+JVASP-3909,SnSb2Te4,bulk,2D-bulk,mp-27947,57.29
+JVASP-3915,NdBr3,bulk,2D-bulk,mp-27975,90.04
+JVASP-3918,SmBr3,bulk,2D-bulk,mp-27976,87.72
+JVASP-5191,SbSBr,bulk,1D-bulk,mp-22971,124.35
+JVASP-3924,UO2F2,bulk,2D-bulk,mp-27980,47.73
+JVASP-3726,CaHI,bulk,intercalated ion,mp-24204,48.83
+JVASP-3159,Rb2Pd3S4,bulk,intercalated ion,mp-11695,95.97
+JVASP-3729,SrHI,bulk,intercalated ion,mp-24205,57.39
+JVASP-16024,NiC2S2N2,bulk,2D-bulk,mp-8129,54.79
+JVASP-3162,KSbS2,bulk,intercalated ion,mp-11703,223.31
+JVASP-4852,ScAgP2Se6,bulk,2D-bulk,mp-13383,75.37
+JVASP-18444,Te2AuCl,bulk,intercalated ion,mp-27490,188.72
+JVASP-3636,AsI3,bulk,2D-bulk,mp-23218,96.39
+JVASP-3735,CaHBr,bulk,intercalated ion,mp-24422,50.29
+JVASP-12026,NbSe2Br2,bulk,2D-bulk,mp-569623,74.06
+JVASP-3738,SrHBr,bulk,intercalated ion,mp-24423,82.8
+JVASP-13990,TaTe5Pt,bulk,2D-bulk,mp-14815,96.14
+JVASP-12056,NiTeO4,bulk,2D-bulk,mp-774160,68.95
+JVASP-15198,UTeN,bulk,2D-bulk,mp-3402,75.34
+JVASP-1990,CoCl2,bulk,2D-bulk,mp-23240,67.45
+JVASP-1915,InSe,bulk,2D-bulk,mp-22691,68.03
+JVASP-3216,NaZnAs,bulk,intercalated ion,mp-13097,118.68
+JVASP-1225,Bi2O3,bulk,3D-bulk,mp-23262,221.35
+JVASP-12066,BiO2,bulk,2D-bulk,mvc-15971,161.3
+JVASP-3510,BiI3,bulk,2D-bulk,mp-22849,96.21
+JVASP-4059,SmBrO,bulk,2D-bulk,mp-29327,56.61
+JVASP-341,WO2,bulk,2D-bulk,mvc-11221,102.66
+JVASP-320,TiS2,bulk,2D-bulk,mvc-11238,64.14
+JVASP-3822,Na2Pd3O4,bulk,intercalated ion,mp-27562,139.05
+JVASP-28381,PdCl2,bulk,2D-bulk,mp-1018891,87.2
+JVASP-3825,ErSCl,bulk,2D-bulk,mp-27616,65.08
+JVASP-13745,CaSi,bulk,intercalated ion,mp-1563,345.59
+JVASP-1927,VCl2,bulk,2D-bulk,mp-22877,71.73
+JVASP-4074,PI2,bulk,0D-bulk,mp-29443,96.32
+JVASP-3450,TiPbO3,bulk,3D-bulk,mp-20459,422.91
+JVASP-60641,Nb3I8,bulk,2D-bulk,mp-27772,100.5
+JVASP-5194,SbSeI,bulk,1D-bulk,mp-22996,236.63
+JVASP-4855,ErAgP2Se6,bulk,2D-bulk,mp-13384,77.71
+JVASP-1930,FeBr2,bulk,2D-bulk,mp-22880,74.28
+JVASP-2035,MnI2,bulk,2D-bulk,mp-28013,82.29
+JVASP-1933,CdCl2,bulk,2D-bulk,mp-22881,70.63
+JVASP-51077,Sr2FeClO3,bulk,intercalated ion,mp-630641,34.5
+JVASP-2523,KAuS,bulk,intercalated ion,mp-7077,343.84
+JVASP-2526,KMgSb,bulk,intercalated ion,mp-7089,110.65
+JVASP-12017,NbBr2O,bulk,2D-bulk,mp-550070,62.8
+JVASP-3936,ThNCl,bulk,2D-bulk,mp-28065,122.63
+JVASP-28383,CN2,bulk,2D-bulk,mp-1019086,52.02
+JVASP-4167,VBrO,bulk,2D-bulk,mp-32497,41.34
+JVASP-3939,ThBrN,bulk,2D-bulk,mp-28066,72.05
+JVASP-3942,ThIN,bulk,2D-bulk,mp-28067,54.0
+JVASP-12158,Y2GeI2,bulk,2D-bulk,mp-676315,52.45
+JVASP-4077,K4HgAs2,bulk,intercalated ion,mp-29484,107.36
+JVASP-54761,NaHO,bulk,intercalated ion,mp-626000,46.99
+JVASP-2901,RbAuS,bulk,intercalated ion,mp-9010,354.17
+JVASP-4083,ClF,bulk,0D-bulk,mp-29504,57.82
+JVASP-4495,Nb2CS2,bulk,2D-bulk,mp-5745,51.92
+JVASP-4089,RbBiO2,bulk,intercalated ion,mp-29521,165.43
+JVASP-5197,SbSI,bulk,2D-bulk,mp-23007,101.7
+JVASP-305,TiO2,bulk,0D-bulk,mvc-13391,88.02
+JVASP-1540,Al2Os,bulk,3D-bulk,mp-7188,742.44
+JVASP-2091,PbF4,bulk,2D-bulk,mp-341,102.41
+JVASP-2106,TlF,bulk,1D-bulk,mp-720,66.56
+JVASP-12057,ZrTiTe4,bulk,2D-bulk,mp-8677,113.12
+JVASP-2038,MnCl2,bulk,2D-bulk,mp-28233,67.52
+JVASP-4858,TmAgP2Se6,bulk,2D-bulk,mp-13385,77.55
+JVASP-14343,CNCl,bulk,0D-bulk,mp-27502,110.72
+JVASP-140,PdSe2,bulk,2D-bulk,mp-2418,166.24
+JVASP-12177,Sb,bulk,intercalated ion,mp-80,571.66
+JVASP-5290,HS7N,bulk,0D-bulk,mp-24290,61.32
+JVASP-4498,FePS3,bulk,2D-bulk,mp-5864,68.48
+JVASP-1429,NaNO2,bulk,intercalated ion,mp-2964,199.22
+JVASP-5200,BiSeI,bulk,1D-bulk,mp-23020,217.49
+JVASP-2928,RbLiSe,bulk,intercalated ion,mp-9250,100.08
+JVASP-28388,B2S2O9,bulk,2D-bulk,mp-1019509,22.81
+JVASP-2931,Al2Te5,bulk,2D-bulk,mp-9254,98.02
+JVASP-11996,HfSiTe,bulk,2D-bulk,mp-13963,63.66
+JVASP-12179,Ta2Se,bulk,2D-bulk,mp-8732,60.31
+JVASP-18481,PuBrO,bulk,intercalated ion,mp-27982,59.93
+JVASP-12085,ThI2,bulk,2D-bulk,mp-27652,80.01
+JVASP-2041,MnBr2,bulk,2D-bulk,mp-28306,74.13
+JVASP-5677,Al2Te3,bulk,2D-bulk,mp-29502,81.67
+JVASP-3987,DyCl3,bulk,2D-bulk,mp-28448,81.4
+JVASP-4101,Bi2Te2Se,bulk,2D-bulk,mp-29666,70.53
+JVASP-3990,ErSeI,bulk,2D-bulk,mp-28458,62.06
+JVASP-2065,CaI2,bulk,intercalated ion,mp-30031,82.42
+JVASP-2068,MgBr2,bulk,2D-bulk,mp-30034,71.93
+JVASP-3993,Sc2CCl2,bulk,2D-bulk,mp-28479,40.48
+JVASP-4397,P4Se5,bulk,0D-bulk,mp-2447,114.36
+JVASP-2244,Sb2Te2Se,bulk,2D-bulk,mp-3525,71.8
+JVASP-11997,As,bulk,2D-bulk,mp-158,134.86
+JVASP-12086,ThI4,bulk,2D-bulk,mp-27697,89.72
+JVASP-18430,FeO2,bulk,2D-bulk,mp-25519,55.29
+JVASP-4119,MgH2O2,bulk,2D-bulk,mp-30247,58.66
+JVASP-5203,SbSI,bulk,1D-bulk,mp-23041,200.96
+JVASP-13155,AlBiBr6,bulk,1D-bulk,mp-31268,70.4
+JVASP-12910,SrH4O3,bulk,intercalated ion,mp-28420,60.62
+JVASP-49755,HoBiO3,bulk,3D-bulk,mp-754300,290.1
+JVASP-12068,Ho2C,bulk,2D-bulk,mp-1640,400.66
+JVASP-4627,TlTe3Pt2,bulk,2D-bulk,mp-9251,138.24
+JVASP-12983,SrBi2O4,bulk,intercalated ion,mp-29048,45.28
+JVASP-4630,TlPt2S3,bulk,2D-bulk,mp-9272,106.05
+JVASP-18461,UBrN,bulk,2D-bulk,mp-27762,54.02
+JVASP-4213,CaSn,bulk,intercalated ion,mp-2450,337.88
+JVASP-18462,UIN,bulk,2D-bulk,mp-27763,51.43
+JVASP-4633,CdPS3,bulk,2D-bulk,mp-9330,69.1
+JVASP-12181,As2Se3,bulk,2D-bulk,mp-909,132.96
+JVASP-3033,RbAuSe,bulk,intercalated ion,mp-9731,345.21
+JVASP-5683,GaTeI7,bulk,0D-bulk,mp-29541,94.04
+JVASP-4513,GaAgP2Se6,bulk,2D-bulk,mp-7008,74.45
+JVASP-60,Te2Mo,bulk,2D-bulk,mp-602,90.98
+JVASP-2385,NaZnP,bulk,intercalated ion,mp-4824,124.8
+JVASP-195,CrSe,bulk,2D-bulk,mp-604915,75.92
+JVASP-28393,CdS,bulk,2D-bulk,mp-1021511,948.93
+JVASP-21244,Hg3B2O6,bulk,3D-bulk,mp-4710,200.51
+JVASP-15421,ZrSiSe,bulk,3D-bulk,mp-4628,87.15
+JVASP-18883,CoO2,bulk,2D-bulk,mp-32686,67.15
+JVASP-3039,Ba4Sb2O,bulk,intercalated ion,mp-9774,232.85
+JVASP-4020,DySBr,bulk,2D-bulk,mp-28928,61.18
+JVASP-4313,PS,bulk,0D-bulk,mp-612,117.84
+JVASP-4023,DySI,bulk,2D-bulk,mp-28929,55.68
+JVASP-15129,UTeO,bulk,2D-bulk,mp-3037,72.84
+JVASP-4026,BiTeCl,bulk,intercalated ion,mp-28944,104.21
+JVASP-284,SnO2,bulk,2D-bulk,mvc-6946,76.45
+JVASP-275,PtO2,bulk,2D-bulk,mp-617,84.51
+JVASP-12160,Al2Si4O11,bulk,2D-bulk,mp-707135,25.86
+JVASP-12069,Zr2Te2P,bulk,2D-bulk,mp-16765,66.04
+JVASP-4035,TaI2O,bulk,2D-bulk,mp-29027,66.31
+JVASP-155,PdS2,bulk,2D-bulk,mp-13682,145.07
+JVASP-3063,KAuSe,bulk,intercalated ion,mp-9881,338.35
+JVASP-4267,SmTe3,bulk,2D-bulk,mp-9399,57.24
+JVASP-12047,CoO2,bulk,2D-bulk,mp-714976,66.6
+JVASP-12182,YTe3,bulk,2D-bulk,mp-945077,57.52
+JVASP-12128,Sr2FeBrO3,bulk,intercalated ion,mp-566641,23.59
+JVASP-13942,Nb3SBr7,bulk,2D-bulk,mp-29057,87.81
+JVASP-5083,FeTe,bulk,2D-bulk,mp-21273,90.24
+JVASP-13003,InTeBr,bulk,2D-bulk,mp-29236,93.93
+JVASP-2853,RbLiS,bulk,intercalated ion,mp-8751,94.14
+JVASP-2733,Li2CeAs2,bulk,intercalated ion,mp-8152,173.22
+JVASP-60643,BiAsO4,bulk,3D-bulk,mp-27911,179.36
+JVASP-590,TaSe2,bulk,2D-bulk,mp-13870,88.52
+JVASP-13916,AlCl3,bulk,2D-bulk,mp-25469,66.67
+JVASP-13848,YbSe,bulk,3D-bulk,mp-10648,755.66
+JVASP-29322,PbI2,bulk,2D-bulk,mp-540789,88.56
+JVASP-2053,RuCl2O,bulk,2D-bulk,mp-29132,71.15
+JVASP-5710,TmI2,bulk,2D-bulk,mp-29671,90.77
+JVASP-13093,Mg5H2O6,bulk,2D-bulk,mp-30241,18.41
+JVASP-29323,VCl2O,bulk,2D-bulk,mp-540793,35.81
+JVASP-1261,HgF,bulk,3D-bulk,mp-706,585.96
+JVASP-4231,USe3,bulk,2D-bulk,mp-9429,69.04
+JVASP-3078,TiS3,bulk,2D-bulk,mp-9920,54.49
+JVASP-28429,TbGaI,bulk,2D-bulk,mp-1025099,44.67
+JVASP-12183,VBr2,bulk,2D-bulk,mp-971787,76.94
+JVASP-12916,Br2O,bulk,1D-bulk,mp-28460,173.32
+JVASP-13094,Mg4H2O5,bulk,2D-bulk,mp-30242,26.39
+JVASP-2056,OsCl2O,bulk,2D-bulk,mp-29133,73.85
+JVASP-8579,HgI2,bulk,2D-bulk,mp-23173,96.58
+JVASP-60650,TaCoTe2,bulk,2D-bulk,mp-28846,76.49
+JVASP-8616,Sr2CoBr2O2,bulk,intercalated ion,mp-24866,46.24
+JVASP-12129,ZnCl2,bulk,2D-bulk,mp-567279,77.92
+JVASP-29325,YCl,bulk,2D-bulk,mp-540884,18.3
+JVASP-8582,CuBr,bulk,3D-bulk,mp-23227,181.19
+JVASP-13095,Mg3H2O4,bulk,2D-bulk,mp-30243,29.35
+JVASP-12184,SiSb3,bulk,intercalated ion,mp-972794,582.88
+JVASP-28431,Al2FeS4,bulk,2D-bulk,mp-1025204,71.67
+JVASP-28433,Nb2CuS4,bulk,2D-bulk,mp-1025305,45.81
+JVASP-8584,UI3,bulk,2D-bulk,mp-23244,98.21
+JVASP-8179,SnS,bulk,1D-bulk,mp-8781,128.9
+JVASP-4044,KAuSe2,bulk,intercalated ion,mp-29138,255.48
+JVASP-8682,AuCN,bulk,3D-bulk,mp-29196,135.73
+JVASP-8587,TbCl3,bulk,2D-bulk,mp-23293,82.34
+JVASP-13104,KAsO2,bulk,intercalated ion,mp-30298,58.19
+JVASP-12130,TiCl3,bulk,2D-bulk,mp-567354,72.44
+JVASP-7808,HfSe3,bulk,2D-bulk,mp-15622,58.53
+JVASP-29329,SmSI,bulk,2D-bulk,mp-541073,45.27
+JVASP-29548,Nb3TeI7,bulk,2D-bulk,mp-567713,97.28
+JVASP-4385,NdGe2,bulk,3D-bulk,mp-2129,760.25
+JVASP-8684,Mg2Al2Se5,bulk,2D-bulk,mp-29624,27.56
+JVASP-4056,PrIO,bulk,2D-bulk,mp-29254,51.83
+JVASP-4343,S5N6,bulk,0D-bulk,mp-1419,82.79
+JVASP-8098,AgNO2,bulk,2D-bulk,mp-5770,136.51
+JVASP-4636,MgAl2Se4,bulk,2D-bulk,mp-9479,35.42
+JVASP-4519,TlPd2Se3,bulk,2D-bulk,mp-7038,124.92
+JVASP-82,ZrS2,bulk,2D-bulk,mp-1186,88.92
+JVASP-12185,Sb3Pb,bulk,2D-bulk,mp-973199,595.95
+JVASP-29369,AgCNO,bulk,3D-bulk,mp-545730,125.57
+JVASP-60671,CoCl2O8,bulk,2D-bulk,mp-31621,26.43
+JVASP-240,NiO2,bulk,2D-bulk,mp-715324,57.78
+JVASP-29370,YbClO,bulk,2D-bulk,mp-546292,45.65
+JVASP-8689,UCO5,bulk,2D-bulk,mp-29761,76.85
+JVASP-12186,SiAs2,bulk,2D-bulk,mp-978553,78.56
+JVASP-29338,TlPt2Se3,bulk,2D-bulk,mp-541487,116.21
+JVASP-12187,SiAs3,bulk,intercalated ion,mp-978567,493.94
+JVASP-12005,SbAsO3,bulk,2D-bulk,mp-28109,66.31
+JVASP-13896,RbMnP,bulk,intercalated ion,mp-21413,50.65
+JVASP-60684,Ca2CuBr2O2,bulk,intercalated ion,mp-545481,43.57
+JVASP-591,TaS2,bulk,2D-bulk,mp-1411,78.46
+JVASP-7785,SnS,bulk,2D-bulk,mp-1379,87.6
+JVASP-12131,HfIN,bulk,2D-bulk,mp-567441,40.34
+JVASP-12058,Si3H,bulk,2D-bulk,mp-995193,25.96
+JVASP-11170,Tl2SiSe3,bulk,intercalated ion,mp-14241,127.44
+JVASP-8698,KrF2,bulk,2D-bulk,mp-30009,213.56
+JVASP-29590,BN,bulk,2D-bulk,mp-569655,70.12
+JVASP-29591,V2NiSe4,bulk,2D-bulk,mp-569662,44.47
+JVASP-12138,CuBiP2Se6,bulk,2D-bulk,mp-569715,78.66
+JVASP-7819,Nb2O5,bulk,3D-bulk,mp-1595,245.37
+JVASP-29339,NbSe2Br2,bulk,2D-bulk,mp-541667,74.06
+JVASP-8658,UBrO2,bulk,2D-bulk,mp-27536,34.51
+JVASP-12918,Ge5Te8As2,bulk,2D-bulk,mp-28487,27.17
+JVASP-29673,HgBr2,bulk,2D-bulk,mp-571558,81.52
+JVASP-7866,Ba2N,bulk,intercalated ion,mp-1892,205.39
+JVASP-29593,ZnSe,bulk,2D-bulk,mp-569679,89.18
+JVASP-8490,InSe,bulk,2D-bulk,mp-21405,151.92
+JVASP-14409,Ta2PdSe6,bulk,2D-bulk,mp-8436,88.28
+JVASP-56984,Ca3SiBr2,bulk,intercalated ion,mp-568050,178.97
+JVASP-143,GaS,bulk,2D-bulk,mp-2507,56.22
+JVASP-11739,VPO5,bulk,2D-bulk,mp-19000,71.15
+JVASP-52376,CaPbI4,bulk,intercalated ion,mp-753670,85.58
+JVASP-12274,InGaS3,bulk,2D-bulk,mp-19885,48.47
+JVASP-29595,ErTe3,bulk,2D-bulk,mp-569701,52.12
+JVASP-308,TiO2,bulk,2D-bulk,mp-25433,59.97
+JVASP-4912,K2Se5,bulk,intercalated ion,mp-18609,100.07
+JVASP-8607,KH2N,bulk,intercalated ion,mp-24428,45.56
+JVASP-4346,P4S3,bulk,0D-bulk,mp-1469,104.64
+JVASP-29906,TbH2Br,bulk,2D-bulk,mp-642807,28.71
+JVASP-8292,MgSn2N2,bulk,3D-bulk,mvc-13757,49.51
+JVASP-29732,VSe,bulk,2D-bulk,mp-604914,87.04
+JVASP-8072,NiP2,bulk,3D-bulk,mp-486,464.34
+JVASP-5308,MnO2,bulk,2D-bulk,mp-25558,54.23
+JVASP-29629,Pr4C2Cl5,bulk,3D-bulk,mp-570498,122.81
+JVASP-311,Ti2O,bulk,3D-bulk,mp-1215,946.44
+JVASP-260,PbS,bulk,3D-bulk,mp-20526,187.61
+JVASP-8705,Mg2H2O3,bulk,2D-bulk,mp-30244,33.92
+JVASP-29630,ZrI2,bulk,2D-bulk,mp-570506,78.03
+JVASP-13855,Mg3Au,bulk,intercalated ion,mp-11251,309.61
+JVASP-8641,MnH2O2,bulk,2D-bulk,mp-25546,66.86
+JVASP-12133,Te2Au,bulk,3D-bulk,mp-567525,317.55
+JVASP-12139,ZrTiSe4,bulk,2D-bulk,mp-570062,96.07
+JVASP-12023,AgI,bulk,2D-bulk,mp-567809,88.71
+JVASP-5629,Ta3SeI7,bulk,2D-bulk,mp-29116,99.89
+JVASP-8166,GaGeTe,bulk,2D-bulk,mp-8211,45.93
+JVASP-13028,PdSe6Cl2,bulk,1D-bulk,mp-29469,102.78
+JVASP-149,TcS2,bulk,2D-bulk,mp-9481,74.42
+JVASP-30279,Co3SbO8,bulk,2D-bulk,mp-765847,50.79
+JVASP-28437,Nb2CoS4,bulk,2D-bulk,mp-1025350,43.94
+JVASP-13856,GaSe,bulk,2D-bulk,mp-11342,59.1
+JVASP-542,NiTe2,bulk,2D-bulk,mp-2578,172.01
+JVASP-9690,NbPO5,bulk,3D-bulk,mp-4888,170.78
+JVASP-8781,BiTeBr,bulk,2D-bulk,mp-33723,105.23
+JVASP-12027,ZrBrN,bulk,2D-bulk,mp-570157,42.07
+JVASP-8667,TbCl,bulk,2D-bulk,mp-27923,54.81
+JVASP-572,VS2,bulk,2D-bulk,mp-9561,86.28
+JVASP-8304,MnS2,bulk,2D-bulk,mvc-14047,59.61
+JVASP-8669,NpO2F2,bulk,2D-bulk,mp-27986,45.28
+JVASP-13030,LiAuI4,bulk,intercalated ion,mp-29520,98.57
+JVASP-22656,HgIBr,bulk,2D-bulk,mp-570172,93.92
+JVASP-8710,BaCu,bulk,intercalated ion,mp-30428,159.93
+JVASP-30280,Co3TeO8,bulk,2D-bulk,mp-765848,57.94
+JVASP-4261,PrTe3,bulk,2D-bulk,mp-12351,57.25
+JVASP-30282,TiCo3O8,bulk,2D-bulk,mp-765864,52.4
+JVASP-8174,Sb2TeSe2,bulk,2D-bulk,mp-8612,72.59
+JVASP-8048,Ba2ZrS4,bulk,intercalated ion,mp-3813,221.51
+JVASP-29263,Ag3SnP7,bulk,2D-bulk,mp-29849,309.41
+JVASP-30475,LuBrO,bulk,2D-bulk,mp-973981,46.78
+JVASP-4222,US3,bulk,2D-bulk,mp-12406,57.9
+JVASP-28438,YbCl3,bulk,3D-bulk,mp-1025388,163.74
+JVASP-12018,SrSbSe2F,bulk,intercalated ion,mp-556194,57.38
+JVASP-30289,FeCo3O8,bulk,2D-bulk,mp-765922,22.01
+JVASP-29375,CdBiClO2,bulk,2D-bulk,mp-550553,169.13
+JVASP-30162,HoBrO,bulk,2D-bulk,mp-752637,41.64
+JVASP-8675,PtS2Cl6,bulk,0D-bulk,mp-28722,65.9
+JVASP-8445,Ga2FeS4,bulk,2D-bulk,mp-20793,33.88
+JVASP-12028,InBr3,bulk,2D-bulk,mp-570219,77.39
+JVASP-14047,Rb3Mo2Cl9,bulk,intercalated ion,mp-29458,88.29
+JVASP-29744,Pb2O3,bulk,2D-bulk,mp-608439,100.33
+JVASP-30208,PrBrO,bulk,2D-bulk,mp-756702,38.28
+JVASP-51358,TlInS2,bulk,2D-bulk,mp-632539,113.2
+JVASP-14161,NbCoTe2,bulk,2D-bulk,mp-5603,80.88
+JVASP-30479,LuH2ClO2,bulk,2D-bulk,mp-976349,91.38
+JVASP-4361,As2O3,bulk,2D-bulk,mp-1581,81.41
+JVASP-29519,VPbClO3,bulk,2D-bulk,mp-566304,124.85
+JVASP-29788,ScHO2,bulk,2D-bulk,mp-625150,88.1
+JVASP-30213,SmH2ClO2,bulk,2D-bulk,mp-757145,105.41
+JVASP-4364,As2O3,bulk,2D-bulk,mp-1582,54.29
+JVASP-14163,As2S3,bulk,2D-bulk,mp-641,127.53
+JVASP-30423,CoO2,bulk,2D-bulk,mp-849598,62.87
+JVASP-12063,CoO2,bulk,2D-bulk,mvc-10954,49.87
+JVASP-30507,AgBiO2,bulk,2D-bulk,mp-996969,107.79
+JVASP-29378,Tl2O,bulk,2D-bulk,mp-551470,78.16
+JVASP-29380,YClO,bulk,2D-bulk,mp-552120,35.06
+JVASP-5215,Bi2Se3,bulk,2D-bulk,mp-23164,124.95
+JVASP-8454,PbO,bulk,2D-bulk,mp-20878,70.33
+JVASP-137,SiS2,bulk,1D-bulk,mp-1602,85.99
+JVASP-8798,TiNbS4,bulk,2D-bulk,mp-34289,92.56
+JVASP-30166,HoIO,bulk,2D-bulk,mp-753173,47.64
+JVASP-28440,YbCl3,bulk,3D-bulk,mp-1025400,111.61
+JVASP-5218,SbCl5,bulk,0D-bulk,mp-23176,61.94
+JVASP-5311,HgPS3,bulk,2D-bulk,mp-27178,70.6
+JVASP-4201,CrI2,bulk,2D-bulk,mp-27215,82.83
+JVASP-1067,Bi2Se3,bulk,2D-bulk,mp-541837,66.81
+JVASP-12064,VO2,bulk,2D-bulk,mvc-11573,58.83
+JVASP-12141,BaB2Se6,bulk,intercalated ion,mp-570823,126.46
+JVASP-164,BCl3,bulk,0D-bulk,mp-23184,108.18
+JVASP-9408,SbPO4,bulk,2D-bulk,mp-3439,104.61
+JVASP-29556,GaSe,bulk,2D-bulk,mp-568263,58.76
+JVASP-8753,NiH2O2,bulk,2D-bulk,mp-32403,65.11
+JVASP-57,MoSe2,bulk,2D-bulk,mp-1634,80.24
+JVASP-30172,FeP2S6,bulk,2D-bulk,mp-753614,43.26
+JVASP-30564,NiS2,bulk,2D-bulk,mvc-11598,67.3
+JVASP-30348,TmClO,bulk,2D-bulk,mp-772295,33.71
+JVASP-317,TiS2,bulk,2D-bulk,mp-2156,89.72
+JVASP-30565,TiO2,bulk,2D-bulk,mvc-11600,41.65
+JVASP-30173,SbOF,bulk,3D-bulk,mp-753661,33.87
+JVASP-1157,GeTe,bulk,2D-bulk,mp-938,543.47
+JVASP-4279,PBr3,bulk,0D-bulk,mp-27257,109.67
+JVASP-12627,Sr3Fe2Cl2O5,bulk,intercalated ion,mp-24935,40.12
+JVASP-296,SnSe,bulk,2D-bulk,mp-2168,143.57
+JVASP-12142,FeI2,bulk,2D-bulk,mp-571122,83.19
+JVASP-5224,HgI2,bulk,2D-bulk,mp-23192,109.31
+JVASP-30175,YIO,bulk,2D-bulk,mp-753712,47.53
+JVASP-5227,FeCl3,bulk,2D-bulk,mp-23204,72.34
+JVASP-28444,HfTe3,bulk,2D-bulk,mp-1025459,74.0
+JVASP-9505,Sr2FeSO3,bulk,intercalated ion,mvc-3245,50.3
+JVASP-28445,LuTe3,bulk,2D-bulk,mp-1025470,52.46
+JVASP-167,MgI2,bulk,2D-bulk,mp-23205,82.06
+JVASP-29642,MgCl2,bulk,2D-bulk,mp-570782,98.4
+JVASP-30176,Y3I7O,bulk,2D-bulk,mp-753727,78.36
+JVASP-28447,DyTe3,bulk,2D-bulk,mp-1025482,52.0
+JVASP-170,MgCl2,bulk,2D-bulk,mp-23210,63.49
+JVASP-30569,SnO2,bulk,2D-bulk,mvc-11686,87.46
+JVASP-34273,AgClO2,bulk,2D-bulk,mp-552169,110.57
+JVASP-326,TiSe2,bulk,2D-bulk,mp-2194,94.48
+JVASP-1070,Sb2Te3,bulk,2D-bulk,mp-1201,78.13
+JVASP-12932,RbBrF4,bulk,intercalated ion,mp-28577,48.54
+JVASP-12065,TeO3,bulk,2D-bulk,mvc-14413,49.34
+JVASP-12031,YGaI,bulk,2D-bulk,mp-571210,44.37
+JVASP-22635,InSiTe3,bulk,2D-bulk,mp-567931,91.49
+JVASP-34822,BiPd2O4,bulk,3D-bulk,mp-25201,138.36
+JVASP-12071,TeO2,bulk,2D-bulk,mp-2125,90.86
+JVASP-57149,CaCl2O4,bulk,intercalated ion,mp-561366,57.21
+JVASP-78964,SnSe,bulk,3D-bulk,mp-8936,152.96
+JVASP-4418,PPdSe,bulk,2D-bulk,mp-3123,83.19
+JVASP-29560,HfBrN,bulk,2D-bulk,mp-568346,42.3
+JVASP-29793,AlH3O3,bulk,2D-bulk,mp-625316,77.6
+JVASP-69,NbSe2,bulk,2D-bulk,mp-2207,98.27
+JVASP-28449,ThTe3,bulk,2D-bulk,mp-1025522,70.24
+JVASP-78893,NbS2,bulk,2D-bulk,mp-1874,0.95
+JVASP-362,ZrSe3,bulk,2D-bulk,mp-1683,58.41
+JVASP-173,BBr3,bulk,0D-bulk,mp-23225,125.36
+JVASP-4388,CS2,bulk,0D-bulk,mp-2232,75.88
+JVASP-593,TaS2,bulk,2D-bulk,mp-1690,91.88
+JVASP-55638,BCl2,bulk,0D-bulk,mp-23316,57.22
+JVASP-24602,PdI2,bulk,2D-bulk,mp-27747,131.73
+JVASP-4189,FeCl2,bulk,2D-bulk,mp-23229,67.41
+JVASP-12097,CeSiI,bulk,2D-bulk,mp-29535,44.98
+JVASP-30519,AlP,bulk,2D-bulk,mp-997569,65.32
+JVASP-5236,PCl3,bulk,0D-bulk,mp-23230,96.07
+JVASP-13742,SmGe2,bulk,3D-bulk,mp-12750,722.91
+JVASP-12136,ZrNCl,bulk,2D-bulk,mp-568592,34.44
+JVASP-85235,Li2UI6,bulk,intercalated ion,mp-570813,83.32
+JVASP-12101,ZrGeTe,bulk,2D-bulk,mp-3208,72.77
+JVASP-9093,Rb2Te,bulk,intercalated ion,mp-1397,388.51
+JVASP-85124,GeSe,bulk,2D-bulk,mp-700,133.0
+JVASP-4243,TiI3,bulk,1D-bulk,mp-23264,111.23
+JVASP-10173,SbTe,bulk,2D-bulk,mp-7716,33.7
+JVASP-12074,TiClO,bulk,2D-bulk,mp-22992,41.29
+JVASP-11999,TiBrO,bulk,2D-bulk,mp-23002,43.11
+JVASP-34482,SrCl2O4,bulk,intercalated ion,mp-555474,58.28
+JVASP-10177,SbAsO4,bulk,2D-bulk,mp-7784,93.94
+JVASP-4531,P4S5,bulk,0D-bulk,mp-7260,86.24
+JVASP-35982,LiBe,bulk,intercalated ion,mp-1001825,540.34
+JVASP-10571,RbSb2Se4,bulk,intercalated ion,mp-9798,124.6
+JVASP-14101,InCuP2Se6,bulk,2D-bulk,mp-22449,79.03
+JVASP-72,WS2,bulk,2D-bulk,mp-224,76.27
+JVASP-9727,Ag2SO4,bulk,3D-bulk,mp-5625,189.38
+JVASP-12001,InBi,bulk,2D-bulk,mp-23313,240.72
+JVASP-4273,AsCl3,bulk,0D-bulk,mp-23280,77.78
+JVASP-57567,AgHgSBr,bulk,3D-bulk,mp-560067,117.39
+JVASP-12102,Ni2SbTe2,bulk,2D-bulk,mp-3250,83.88
+JVASP-30632,SbN,bulk,2D-bulk,mvc-15384,80.68
+JVASP-12077,LuHCl,bulk,2D-bulk,mp-23896,36.15
+JVASP-12459,Pr2I5,bulk,2D-bulk,mp-22854,67.01
+JVASP-58187,BaSn4O8,bulk,intercalated ion,mvc-600,56.36
+JVASP-12033,YI3,bulk,2D-bulk,mp-571442,92.27
+JVASP-176,SbI3,bulk,2D-bulk,mp-23281,97.59
+JVASP-12003,NbO2,bulk,2D-bulk,mp-25214,67.44
+JVASP-4264,AlBr3,bulk,0D-bulk,mp-23288,100.05
+JVASP-12079,Te4O9,bulk,2D-bulk,mp-27127,110.77
+JVASP-35791,DySb2,bulk,2D-bulk,mp-1018158,96.24
+JVASP-30538,MoO2,bulk,2D-bulk,mvc-10952,101.11
+JVASP-36561,NaLi2As,bulk,intercalated ion,mp-1014873,183.16
+JVASP-12080,UBr4,bulk,2D-bulk,mp-27153,70.27
+JVASP-5713,Nb3TeI7,bulk,2D-bulk,mp-29689,97.53
+JVASP-29802,TeH2O4,bulk,2D-bulk,mp-625526,50.98
+JVASP-29803,CdH2O2,bulk,2D-bulk,mp-625548,75.73
+JVASP-30547,CoS2,bulk,2D-bulk,mvc-11233,124.5
+JVASP-50932,YBiO3,bulk,3D-bulk,mp-754152,286.05
+JVASP-29884,CdInGaS4,bulk,2D-bulk,mp-630773,37.07
+JVASP-30548,FeS2,bulk,3D-bulk,mvc-11234,50.57
+JVASP-35647,YSb2,bulk,3D-bulk,mp-1018112,91.1
+JVASP-29569,UTe3,bulk,2D-bulk,mp-568948,75.2
+JVASP-35815,TbCu2S2,bulk,3D-bulk,mp-1018637,106.05
+JVASP-12034,NbCoTe2,bulk,2D-bulk,mp-571471,80.47
+JVASP-13904,AgClO2,bulk,2D-bulk,mp-22959,62.29
+JVASP-29572,AgBiP2Se6,bulk,2D-bulk,mp-569126,81.65
+JVASP-12103,AuBr,bulk,2D-bulk,mp-505366,84.63
+JVASP-12104,FeS,bulk,2D-bulk,mp-505531,85.46
+JVASP-29574,BiI3,bulk,2D-bulk,mp-569157,92.65
+JVASP-12144,Sb2TeSe2,bulk,2D-bulk,mp-571550,72.31
+JVASP-5146,InAgP2S6,bulk,2D-bulk,mp-22661,70.53
+JVASP-12010,MoO3,bulk,2D-bulk,mp-510584,45.94
+JVASP-4501,VAgP2Se6,bulk,2D-bulk,mp-6543,74.7
+JVASP-29575,Fe3Se4,bulk,2D-bulk,mp-569240,52.12
+JVASP-4234,RuBr3,bulk,1D-bulk,mp-23294,99.69
+JVASP-78,Te2W,bulk,2D-bulk,mp-22693,84.9
+JVASP-39,AlN,bulk,3D-bulk,mp-661,626.82
+JVASP-4258,MoBr3,bulk,1D-bulk,mp-23312,95.03
+JVASP-122,SnSe2,bulk,2D-bulk,mp-665,93.47
+JVASP-50044,TiBi2O5,bulk,3D-bulk,mp-755121,157.58
+JVASP-4255,AsBr3,bulk,0D-bulk,mp-23317,89.15
+JVASP-4180,HgCl2,bulk,0D-bulk,mp-22855,196.31
+JVASP-5254,BiSBr,bulk,1D-bulk,mp-23324,110.97
+JVASP-602,Te2Ir,bulk,2D-bulk,mp-2285,211.1
+JVASP-4534,PPdS,bulk,2D-bulk,mp-7280,79.81
+JVASP-5164,CuI,bulk,2D-bulk,mp-22863,79.2
+JVASP-4240,NdTe3,bulk,2D-bulk,mp-740,57.27
+JVASP-54835,CdBiSe2I,bulk,3D-bulk,mp-570961,230.9
+JVASP-5560,TaI2Cl2,bulk,1D-bulk,mp-28683,142.13
+JVASP-5566,Al3Te3I,bulk,1D-bulk,mp-28693,61.0
+JVASP-63,Te2Mo,bulk,2D-bulk,mp-7459,86.87
+JVASP-189,CrS2,bulk,2D-bulk,mp-755263,107.71
+JVASP-26404,SrBiBrO2,bulk,intercalated ion,mp-552234,177.25
+JVASP-5335,NbSe2Cl2,bulk,2D-bulk,mp-27361,69.42
+JVASP-231,MoSe2,bulk,2D-bulk,mp-7581,79.55
+JVASP-299,SnSe,bulk,2D-bulk,mp-691,152.65
+JVASP-4540,NbSe2,bulk,2D-bulk,mp-7597,94.06
+JVASP-5338,NbS2Cl2,bulk,2D-bulk,mp-27362,68.52
+JVASP-125,PtS2,bulk,2D-bulk,mp-762,95.49
+JVASP-5344,SbBr3,bulk,0D-bulk,mp-27399,88.65
+JVASP-25097,Ga,bulk,2D-bulk,mp-10021,250.49
+JVASP-837,Bi,bulk,2D-bulk,mp-23152,265.61
+JVASP-26626,Ba2InBrO3,bulk,intercalated ion,mp-555212,36.44
+JVASP-4549,AgF2,bulk,3D-bulk,mp-7715,150.8
+JVASP-25690,NpIO,bulk,2D-bulk,mp-556939,52.29
+JVASP-25144,P,bulk,intercalated ion,mp-157,111.76
+JVASP-4558,Ta2CS2,bulk,2D-bulk,mp-7814,49.97
+JVASP-895,I,bulk,0D-bulk,mp-23153,196.43
+JVASP-14144,LuPS4,bulk,2D-bulk,mp-30287,66.08
+JVASP-263,Te2Pd,bulk,2D-bulk,mp-782,202.39
+JVASP-353,ZrS,bulk,3D-bulk,mp-7859,199.72
+JVASP-272,PtO2,bulk,2D-bulk,mp-7868,79.79
+JVASP-25047,P,bulk,intercalated ion,mp-130,77.25
+JVASP-26381,SmZnPO,bulk,3D-bulk,mp-550820,126.09
+JVASP-28347,ZrN2,bulk,3D-bulk,mp-1008600,903.94
+JVASP-28350,NbS2,bulk,2D-bulk,mp-1008860,93.48
+JVASP-28351,LuSb2,bulk,2D-bulk,mp-1008902,98.84
+JVASP-536,TaSe2,bulk,2D-bulk,mp-7926,90.69
+JVASP-4570,BN,bulk,2D-bulk,mp-7991,58.9
+JVASP-30,GaN,bulk,3D-bulk,mp-804,499.83
+JVASP-26529,CrF2,bulk,2D-bulk,mp-554340,138.58
+JVASP-26393,NbTlBr4O,bulk,intercalated ion,mp-551826,83.56
+JVASP-13817,NbCl4,bulk,1D-bulk,mp-31040,74.08
+JVASP-38032,SbClO,bulk,intercalated ion,mp-989196,61.93
+JVASP-36762,AgBiO2,bulk,3D-bulk,mp-996970,235.69
+JVASP-12161,HgPSe3,bulk,2D-bulk,mp-7293,82.06
+JVASP-29967,Bi2PbSe4,bulk,2D-bulk,mp-675543,48.72
+JVASP-12048,BiBr3,bulk,2D-bulk,mp-752602,81.02
+JVASP-43370,AlBiO3,bulk,3D-bulk,mp-775763,152.71
+JVASP-13785,GaTeCl,bulk,2D-bulk,mp-27449,80.39
+JVASP-12122,ScIO,bulk,2D-bulk,mp-559760,39.21
+JVASP-30181,YIO,bulk,2D-bulk,mp-754038,40.95
+JVASP-5722,SiH,bulk,2D-bulk,mp-29803,46.42
+JVASP-30182,CeBrO,bulk,2D-bulk,mp-754112,65.02
+JVASP-30183,TmClO,bulk,2D-bulk,mp-754113,40.04
+JVASP-521,Sc2C,bulk,2D-bulk,mp-29941,423.69
+JVASP-29700,TePdI2,bulk,2D-bulk,mp-573321,79.09
+JVASP-29701,Lu2CCl2,bulk,2D-bulk,mp-573376,42.1
+JVASP-45,FeSe,bulk,2D-bulk,mp-20311,85.56
+JVASP-29714,AgI,bulk,2D-bulk,mp-580941,254.58
+JVASP-30320,FeC2O6,bulk,2D-bulk,mp-769642,43.06
+JVASP-30200,BSbO3,bulk,3D-bulk,mp-755829,75.35
+JVASP-581,NbSe2,bulk,2D-bulk,mp-10228,101.18
+JVASP-36715,Na2Cl,bulk,intercalated ion,mp-990084,199.88
+JVASP-5473,ZrFeCl6,bulk,2D-bulk,mp-28208,72.04
+JVASP-29621,AgAuCl4,bulk,2D-bulk,mp-570340,85.87
+JVASP-30503,CuHO2,bulk,3D-bulk,mp-996953,103.69
+JVASP-5809,MgPSe3,bulk,2D-bulk,mp-30943,71.9
+JVASP-29624,YbI2,bulk,2D-bulk,mp-570418,84.17
+JVASP-5011,KMnP,bulk,intercalated ion,mp-20422,47.5
+JVASP-29496,AgPb4ClO4,bulk,2D-bulk,mp-560923,110.99
+JVASP-5476,HfFeCl6,bulk,2D-bulk,mp-28220,71.85
+JVASP-30504,HAuO2,bulk,2D-bulk,mp-996955,87.59
+JVASP-365,ZrSe2,bulk,2D-bulk,mp-2076,95.44
+JVASP-29431,CdSbS2Cl,bulk,2D-bulk,mp-557049,194.23
+JVASP-36776,LiCuO2,bulk,3D-bulk,mp-996987,152.64
+JVASP-4489,CdPS3,bulk,2D-bulk,mp-5328,67.22
+JVASP-29439,VS2,bulk,2D-bulk,mp-557523,59.73
+JVASP-29539,PbI2,bulk,2D-bulk,mp-567503,88.74
+JVASP-29442,Bi14Te13S8,bulk,2D-bulk,mp-557619,64.69
+JVASP-600,ReSe2,bulk,2D-bulk,mp-541582,75.1
+JVASP-356,ZrTe3,bulk,2D-bulk,mp-2089,74.82
+JVASP-29287,SnBi2Te4,bulk,2D-bulk,mp-38605,55.88
+JVASP-29443,NbIO2,bulk,2D-bulk,mp-557685,35.37
+JVASP-36723,PbBrCl,bulk,2D-bulk,mp-995147,259.82
+JVASP-29289,ZnC2S2O6F6,bulk,2D-bulk,mp-40886,15.7
+JVASP-29292,TbHO2,bulk,2D-bulk,mp-504474,43.5
+JVASP-36829,CuBiO2,bulk,3D-bulk,mp-997054,112.17
+JVASP-36785,HAuO2,bulk,3D-bulk,mp-996998,181.24
+JVASP-30404,TiGeO3,bulk,2D-bulk,mp-780260,34.59
+JVASP-128,PtSe2,bulk,2D-bulk,mp-1115,107.58
+JVASP-29722,FeCl3,bulk,2D-bulk,mp-583463,36.45
+JVASP-29304,Nb3SiTe6,bulk,2D-bulk,mp-505137,94.3
+JVASP-29728,YbBrO,bulk,2D-bulk,mp-601693,38.76
+JVASP-13886,CeS,bulk,3D-bulk,mp-20560,430.04
+JVASP-5053,InAgP2Se6,bulk,2D-bulk,mp-20902,78.87
+JVASP-281,SnO,bulk,2D-bulk,mp-2097,100.68
+JVASP-37000,CaTlCl3,bulk,intercalated ion,mp-998787,155.31
+JVASP-29730,TaTe2,bulk,2D-bulk,mp-601823,115.5
+JVASP-30472,LuIO,bulk,2D-bulk,mp-973585,47.0
+JVASP-29780,CdInGaS4,bulk,2D-bulk,mp-624929,77.46
+JVASP-13787,AlClO,bulk,2D-bulk,mp-27863,36.37
+JVASP-29345,ThTe2I2,bulk,2D-bulk,mp-542180,95.78
+JVASP-13790,W2N,bulk,3D-bulk,mp-27943,515.58
+JVASP-30241,VC2O6,bulk,2D-bulk,mp-763352,39.91
+JVASP-29960,Nb3IrSe8,bulk,2D-bulk,mp-675066,88.04
+JVASP-32731,CrBr2,bulk,1D-bulk,mp-567624,77.31
+JVASP-29611,Cr3Te4,bulk,2D-bulk,mp-570122,55.66
+JVASP-290,SnS2,bulk,2D-bulk,mp-9984,82.34
+JVASP-5413,TbBr,bulk,2D-bulk,mp-27924,58.43
+JVASP-30495,B2C3N6,bulk,2D-bulk,mp-989460,44.03
+JVASP-5416,Ge2S3I2,bulk,0D-bulk,mp-27928,388.01
+JVASP-4438,CrSiTe3,bulk,2D-bulk,mp-3779,87.05
+JVASP-4409,FePSe3,bulk,2D-bulk,mp-2928,74.87
+JVASP-152,SiP2,bulk,2D-bulk,mp-9996,70.1
+JVASP-5428,GeBi2Te4,bulk,2D-bulk,mp-27948,53.75
+JVASP-5431,SNCl,bulk,0D-bulk,mp-27952,77.95
+JVASP-5437,CBrN,bulk,0D-bulk,mp-27989,108.49
+JVASP-5653,AlTeI7,bulk,0D-bulk,mp-29407,95.51
+JVASP-29666,TiCl3,bulk,2D-bulk,mp-571424,61.07
+JVASP-278,Te2Pt,bulk,2D-bulk,mp-399,144.32
+JVASP-5443,BaBrCl,bulk,intercalated ion,mp-28049,195.64
+JVASP-5656,AlSeBr7,bulk,0D-bulk,mp-29408,89.92
+JVASP-4456,Nb2CS2,bulk,2D-bulk,mp-4384,51.87
+JVASP-46152,VOF,bulk,3D-bulk,mp-769647,54.87
+JVASP-5659,HfCl4,bulk,1D-bulk,mp-29422,71.62
+JVASP-29712,Re3Se4Cl,bulk,2D-bulk,mp-580748,68.03
+JVASP-29713,ZrIN,bulk,2D-bulk,mp-580886,39.88
+JVASP-30753,Cr3O8,bulk,2D-bulk,mvc-8154,57.02
+JVASP-30460,BiS2,bulk,2D-bulk,mp-971673,173.8
+JVASP-30462,C3N4,bulk,2D-bulk,mp-971684,86.86
+JVASP-47333,LiVF4,bulk,intercalated ion,mp-766952,128.71
+JVASP-5449,PbBr2,bulk,1D-bulk,mp-28077,105.43
+JVASP-14011,KCN,bulk,intercalated ion,mp-20134,159.07
+JVASP-4285,Sb2S3,bulk,1D-bulk,mp-2809,138.27
+JVASP-48,C,bulk,2D-bulk,mp-48,70.36
+JVASP-5458,TiCl2,bulk,2D-bulk,mp-28116,66.7
+JVASP-47083,LiVF3,bulk,intercalated ion,mp-765845,98.1
+JVASP-4276,VCl3,bulk,2D-bulk,mp-28117,73.32
+JVASP-535,TaSe2,bulk,2D-bulk,mp-500,91.53
+JVASP-30186,TiSnO3,bulk,2D-bulk,mp-754246,35.87
+JVASP-54,MoS2,bulk,2D-bulk,mp-2815,76.99
+JVASP-8,Te2Mo,bulk,2D-bulk,mp-MoTe2Td,86.84
+JVASP-18357,TiCl3,bulk,2D-bulk,mp-23275,73.49
+JVASP-29617,BiSe,bulk,2D-bulk,mp-570286,3.01
+JVASP-30040,PtCl2,bulk,2D-bulk,mp-684670,60.98
+JVASP-30044,YbBr3,bulk,2D-bulk,mp-685068,123.01
+JVASP-12585,ZrP2H2O6,bulk,2D-bulk,mp-24030,48.15
+JVASP-30453,GaHO2,bulk,2D-bulk,mp-867675,38.11
+JVASP-30059,CrPO4,bulk,2D-bulk,mp-690012,91.04
+JVASP-30062,Nb2SiTe4,bulk,3D-bulk,mp-690578,121.15
+JVASP-37033,TiAu,bulk,3D-bulk,mp-998972,355.05
+JVASP-5743,Nb3Cl8,bulk,2D-bulk,mp-29950,72.97
+JVASP-4198,CoBr2,bulk,2D-bulk,mp-30033,75.46
+JVASP-5752,TlSbO3,bulk,2D-bulk,mp-30058,42.2
+JVASP-22646,CdBr2,bulk,2D-bulk,mp-568690,75.23
+JVASP-28354,Se,bulk,2D-bulk,mp-1009757,147.17
+JVASP-21253,Te2SO7,bulk,2D-bulk,mp-4906,108.63
+JVASP-30189,TmBrO,bulk,2D-bulk,mp-754526,41.32
+JVASP-38027,SbBrO,bulk,intercalated ion,mp-989189,53.91
+JVASP-9754,Tl2SnAs2S6,bulk,intercalated ion,mp-6023,93.97
+JVASP-9496,Sr2MnSO3,bulk,intercalated ion,mvc-3229,52.75
+JVASP-51672,BaH2O3,bulk,intercalated ion,mp-642653,78.32
+JVASP-38029,SnClF,bulk,intercalated ion,mp-989192,81.03
+JVASP-51673,SrH2O3,bulk,intercalated ion,mp-642654,78.33
+JVASP-19033,SnP7Au3,bulk,1D-bulk,mp-3245,278.16
+JVASP-10734,CaSb4O8,bulk,intercalated ion,mvc-10699,86.61
+JVASP-10796,Ag2SeO4,bulk,3D-bulk,mp-11641,195.01
+JVASP-29482,LuSBr,bulk,2D-bulk,mp-560054,471.75
+JVASP-4282,CrBr3,bulk,2D-bulk,mp-27734,79.08
+JVASP-5386,TiBr2,bulk,2D-bulk,mp-27785,75.93
+JVASP-213,HfSe3,bulk,2D-bulk,mp-976058,58.41
+JVASP-29946,PbI2,bulk,2D-bulk,mp-672671,87.95
+JVASP-5395,TiIN,bulk,2D-bulk,mp-27848,44.7
+JVASP-594,TaS2,bulk,2D-bulk,mp-1984,87.15
+JVASP-29651,RuCl3,bulk,2D-bulk,mp-570997,74.42
+JVASP-17,BN,bulk,2D-bulk,mp-984,71.34
+JVASP-210,HfS2,bulk,2D-bulk,mp-985829,86.83
+JVASP-216,HfSe2,bulk,2D-bulk,mp-985831,92.05
+JVASP-4657,GaS,bulk,2D-bulk,mp-9889,57.08
+JVASP-368,ZrS3,bulk,2D-bulk,mp-9921,55.49
+JVASP-578,NbS2,bulk,2D-bulk,mp-995122,96.63
+JVASP-9389,CaCO3,bulk,intercalated ion,mp-3205,247.89
+JVASP-4660,DyBC,bulk,2D-bulk,mp-9936,8.22
+JVASP-10209,K2As2Pd,bulk,intercalated ion,mp-8147,157.94
+JVASP-9181,BaV4O8,bulk,intercalated ion,mvc-1037,32.97
+JVASP-12502,Pr2Br5,bulk,3D-bulk,mp-23169,93.65
+JVASP-20485,SmS,bulk,2D-bulk,mp-1879,62.39
+JVASP-8218,HfS3,bulk,2D-bulk,mp-9922,55.69
+JVASP-19799,Te2Au,bulk,3D-bulk,mp-1662,316.58
+JVASP-35191,ZnSiO3,bulk,3D-bulk,mp-1020623,193.61
+JVASP-12900,TlI3,bulk,intercalated ion,mp-28329,254.94
+JVASP-4666,GaTe,bulk,2D-bulk,mp-10009,65.97
+JVASP-66,NbS2,bulk,2D-bulk,mp-10033,92.93
+JVASP-4894,TaTe4Ir,bulk,2D-bulk,mp-17287,100.42
+JVASP-252,PbO,bulk,2D-bulk,mp-19921,85.9
+JVASP-4999,RbMnAs,bulk,intercalated ion,mp-20242,50.57
+JVASP-4186,Te2Br,bulk,1D-bulk,mp-27648,101.54
+JVASP-4210,Te2I,bulk,1D-bulk,mp-27655,106.93
+JVASP-5371,S3N2Cl2,bulk,intercalated ion,mp-27699,101.22
+JVASP-5374,BiI,bulk,1D-bulk,mp-27708,77.69
+JVASP-822,As,bulk,2D-bulk,mp-11,150.55
+JVASP-5575,Nb2Te6I,bulk,2D-bulk,mp-28745,107.82
+JVASP-5578,NdI2,bulk,2D-bulk,mp-28753,98.6
+JVASP-5590,P2Se5,bulk,0D-bulk,mp-28860,122.46
+JVASP-5596,PSe,bulk,1D-bulk,mp-28885,96.67
+JVASP-5599,Hf3Te2,bulk,2D-bulk,mp-28919,78.34
+JVASP-5602,Nb3TeCl7,bulk,2D-bulk,mp-28938,72.98
+JVASP-5611,SrThBr6,bulk,intercalated ion,mp-29016,115.68
+JVASP-54795,AgCl,bulk,3D-bulk,mp-570858,125.73
+JVASP-5632,Ta3TeI7,bulk,2D-bulk,mp-29117,94.75
+JVASP-4331,Na3As,bulk,intercalated ion,mp-1136,250.04
+JVASP-5767,PdSCl,bulk,1D-bulk,mp-30099,88.21
+JVASP-5770,AsCl5,bulk,0D-bulk,mp-30106,131.39
+JVASP-5779,HfBrN,bulk,2D-bulk,mp-30302,37.03
+JVASP-4219,AlI3,bulk,0D-bulk,mp-30930,120.51
+JVASP-5845,NbI5,bulk,1D-bulk,mp-31487,178.35
+JVASP-5851,CrBrO,bulk,2D-bulk,mp-31725,41.46
+JVASP-5857,VBr2O,bulk,2D-bulk,mp-32450,67.66
+JVASP-219,HfTe2,bulk,2D-bulk,mp-32887,108.0
+JVASP-4423,ZnPS3,bulk,2D-bulk,mp-3342,66.08
+JVASP-25,Bi2Te3,bulk,2D-bulk,mp-34202,250.82
+JVASP-19672,Y2C,bulk,3D-bulk,mp-1334,411.29
+JVASP-4204,PdBr2,bulk,1D-bulk,mp-27857,84.4
+JVASP-3654,ScCl3,bulk,2D-bulk,mp-23309,69.31
+JVASP-22647,CdBr2,bulk,2D-bulk,mp-568722,75.79
+JVASP-12087,Nb3Br8,bulk,2D-bulk,mp-27771,85.96
+JVASP-51060,SrAl2Cl8,bulk,intercalated ion,mp-628726,54.99
+JVASP-30312,YBrO,bulk,2D-bulk,mp-768906,50.01
+JVASP-29420,AgBiSCl2,bulk,2D-bulk,mp-556094,241.14
+JVASP-12088,SiP,bulk,2D-bulk,mp-2798,65.85
+JVASP-12032,TiCl3,bulk,2D-bulk,mp-571377,71.48
+JVASP-16763,Ti2Te2P,bulk,2D-bulk,mp-12527,58.85
+JVASP-17636,NaMnP,bulk,intercalated ion,mp-20227,86.28
+JVASP-29480,NbP2S8,bulk,2D-bulk,mp-559923,78.64
+JVASP-17551,ZrSiTe,bulk,2D-bulk,mp-19917,67.95
+JVASP-12896,PtI2,bulk,2D-bulk,mp-28319,133.73
+JVASP-17278,HfSiSe,bulk,3D-bulk,mp-13962,77.46
+JVASP-17589,LiFeP,bulk,intercalated ion,mp-20049,162.14
+JVASP-19704,NbF4,bulk,2D-bulk,mp-1416,101.93
+JVASP-192,CrS2,bulk,2D-bulk,mp-28910,54.98
+JVASP-56556,BaThBr6,bulk,intercalated ion,mp-570615,48.54
+JVASP-9375,P2Pd3S8,bulk,2D-bulk,mp-3006,83.76
+JVASP-12009,ZrBr,bulk,2D-bulk,mp-504594,55.34
+JVASP-52257,Li2WS4,bulk,intercalated ion,mp-753195,87.98
+JVASP-29647,Bi2Pb2Se5,bulk,2D-bulk,mp-570930,38.56
+JVASP-13818,Ag2S,bulk,2D-bulk,mp-31053,155.4
+JVASP-29974,Ag3SI,bulk,3D-bulk,mp-676121,42.33
+JVASP-8215,Te3As2,bulk,2D-bulk,mp-9897,71.72
+JVASP-12899,RbI3,bulk,intercalated ion,mp-28328,248.56
+JVASP-13955,Bi2TeSe2,bulk,2D-bulk,mp-31406,71.99
+JVASP-29975,Bi2Te4Pb,bulk,2D-bulk,mp-676250,55.67
+JVASP-29655,TiBr3,bulk,2D-bulk,mp-571065,50.39
+JVASP-56606,Pr3OsI3,bulk,3D-bulk,mp-570779,71.98
+JVASP-9080,HfTe5,bulk,2D-bulk,mp-1168,88.25
+JVASP-57459,CdBiS2Cl,bulk,3D-bulk,mp-558849,253.8
+JVASP-12888,LiBiO2,bulk,intercalated ion,mp-28253,52.17
+JVASP-58999,Rb3Nb2Br9,bulk,intercalated ion,mp-29413,234.05
+JVASP-4645,Tl4SnS3,bulk,0D-bulk,mp-9622,100.85
+JVASP-5581,Nb3GeTe6,bulk,2D-bulk,mp-28754,94.87

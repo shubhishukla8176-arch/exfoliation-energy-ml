@@ -1,0 +1,237 @@
+,exfoliation_energy
+coordination_min,0.3541519303694672
+magpie_MagpieData maximum MendeleevNumber,-0.3488821907749978
+magpie_MagpieData maximum NpValence,-0.34750410523571795
+magpie_MagpieData maximum Column,-0.34567378747261535
+coordination_mean,0.30471540828484217
+weighted_coordination_mean,0.30471540828484217
+magpie_MagpieData mode GSmagmom,0.27955437034577185
+magpie_MagpieData mode SpaceGroupNumber,0.27031340080620553
+magpie_MagpieData mean NpValence,-0.2645155008613401
+magpie_MagpieData minimum SpaceGroupNumber,0.2559740561004587
+magpie_MagpieData mode MeltingT,0.24543833738994417
+magpie_MagpieData mean SpaceGroupNumber,0.24470315963814385
+magpie_MagpieData mode NUnfilled,0.23670009523216587
+magpie_MagpieData mode NdUnfilled,0.22817474273265723
+fraction_Ge,0.22444020822666058
+magpie_MagpieData range NpValence,-0.2240140986881293
+magpie_MagpieData minimum MeltingT,0.2224277960891454
+lattice_c,-0.21241856247918617
+magpie_MagpieData mean Electronegativity,-0.21012384247307164
+magpie_MagpieData mean MendeleevNumber,-0.20596288750473882
+magpie_MagpieData mode CovalentRadius,0.1850987231496842
+magpie_MagpieData range SpaceGroupNumber,-0.1822526826452291
+stoich_0-norm,-0.17798182816740318
+magpie_MagpieData maximum Electronegativity,-0.15740144855140079
+fraction_Au,0.15543175178065338
+magpie_MagpieData mean CovalentRadius,0.15148891316941235
+magpie_MagpieData avg_dev NpValence,-0.15015609370945576
+coordination_max,0.1456493659968497
+magpie_MagpieData range MeltingT,-0.14541539095790817
+magpie_MagpieData mean NfValence,0.1407174619951534
+fraction_Os,0.13977558098217713
+magpie_MagpieData mode Electronegativity,-0.1379624314897628
+magpie_MagpieData range NdUnfilled,-0.13741882598310545
+magpie_MagpieData maximum NdUnfilled,-0.13741882598310545
+magpie_MagpieData mode NpValence,-0.13735817304476444
+fraction_Al,0.13713467913830735
+fraction_Be,0.1349799606702272
+magpie_MagpieData mean Column,-0.1344600759678162
+magpie_MagpieData range NUnfilled,-0.13442681110194826
+magpie_MagpieData minimum NUnfilled,0.13334677542529003
+fraction_Sb,0.131800644626932
+c_over_a,-0.13138746876847715
+stoich_2-norm,0.12913741302665468
+magpie_MagpieData mode Row,0.12638714816009053
+magpie_MagpieData avg_dev NdUnfilled,-0.12524709965326236
+beta,0.12501703081429572
+magpie_MagpieData avg_dev SpaceGroupNumber,-0.12409039150439076
+magpie_MagpieData avg_dev MeltingT,-0.1220289563073949
+fraction_Cd,0.1201723315364128
+magpie_MagpieData avg_dev NpUnfilled,0.11921767409471833
+fraction_K,0.11672422010016467
+magpie_MagpieData mode NfUnfilled,0.11668456661496796
+gamma,0.11664501082910812
+magpie_MagpieData mean Row,0.11602936798494018
+magpie_MagpieData range Column,-0.11495787833527045
+alpha,0.1143091926560713
+stoich_3-norm,0.1126580572180769
+magpie_MagpieData minimum GSvolume_pa,0.11190437103660883
+fraction_Hg,0.10867915894822681
+magpie_MagpieData mode MendeleevNumber,-0.10645216052626699
+magpie_MagpieData minimum CovalentRadius,0.10541732285266688
+magpie_MagpieData mean AtomicWeight,0.10528316965008279
+magpie_MagpieData avg_dev NUnfilled,-0.10526220222755296
+magpie_MagpieData mean Number,0.10469695833146317
+fraction_Cl,-0.10255781241458088
+fraction_Yb,0.10201360781004275
+magpie_MagpieData range Electronegativity,-0.10090468951525713
+magpie_MagpieData maximum NfValence,0.10052218331204642
+magpie_MagpieData avg_dev NfValence,0.09941827391667805
+stoich_5-norm,0.09934238753079312
+coordination_std,-0.0991885211191405
+magpie_MagpieData maximum NUnfilled,-0.09868091895687524
+magpie_MagpieData maximum GSmagmom,-0.09810134366290608
+magpie_MagpieData range GSmagmom,-0.09810134366290608
+lattice_a,-0.09803406774095394
+number_of_atoms,-0.09518162975622457
+magpie_MagpieData avg_dev AtomicWeight,0.09513989786012128
+stoich_7-norm,0.09469727568636682
+magpie_MagpieData mean GSvolume_pa,0.09427149201439325
+fraction_Rb,0.09342452513397556
+magpie_MagpieData avg_dev Number,0.09322032987172442
+magpie_MagpieData mode Number,0.09259991844461285
+magpie_MagpieData mode NfValence,0.09232454747582267
+fraction_H,-0.09218680084691616
+stoich_10-norm,0.09168528085380155
+magpie_MagpieData range NfValence,0.09060780012935941
+magpie_MagpieData mode AtomicWeight,0.09053945710781887
+magpie_MagpieData maximum Number,0.08933418805396198
+magpie_MagpieData minimum Row,0.08839139705418546
+magpie_MagpieData maximum AtomicWeight,0.08831469898873216
+magpie_MagpieData maximum GSbandgap,-0.08800011327664721
+fraction_N,0.0868109594812539
+magpie_MagpieData avg_dev GSmagmom,-0.08648013719549297
+magpie_MagpieData mean GSbandgap,-0.08598481325013563
+fraction_O,-0.0856010529808041
+magpie_MagpieData mean NpUnfilled,0.08462007264099025
+magpie_MagpieData mean MeltingT,0.08453291377441872
+magpie_MagpieData range GSbandgap,-0.08346046395352874
+magpie_MagpieData maximum NValence,0.08217022345469802
+magpie_MagpieData avg_dev NValence,0.08112742550236986
+magpie_MagpieData mode NpUnfilled,0.08102487981231132
+magpie_MagpieData mean NsValence,-0.08066315395073545
+magpie_MagpieData avg_dev Column,-0.08026372293955757
+magpie_MagpieData mode GSbandgap,-0.07905997162650517
+magpie_MagpieData mode Column,-0.07809034665073267
+magpie_MagpieData mean GSmagmom,-0.07796686572776715
+magpie_MagpieData minimum NpUnfilled,0.0778829622643724
+magpie_MagpieData mean NsUnfilled,0.07545664187382066
+magpie_MagpieData minimum NfValence,0.07447145347540342
+magpie_MagpieData maximum GSvolume_pa,0.07432751769144111
+magpie_MagpieData mode GSvolume_pa,0.07403390587461466
+magpie_MagpieData minimum Number,0.0740242515468804
+lattice_b,-0.07374035028688805
+magpie_MagpieData minimum AtomicWeight,0.07333685132814728
+magpie_MagpieData maximum MeltingT,-0.07281850284113514
+fraction_Li,0.0721674745422064
+fraction_Br,-0.07135833343572123
+magpie_MagpieData maximum Row,0.0712389576843862
+fraction_W,0.07034133228671402
+magpie_MagpieData maximum NpUnfilled,0.06778344540703839
+fraction_Ti,0.06612775697254639
+fraction_Nd,0.06608493740550261
+magpie_MagpieData mean NdUnfilled,-0.0636314165149132
+fraction_V,-0.06161615423324244
+magpie_MagpieData mean NValence,0.06028346274684178
+magpie_MagpieData range NValence,0.06022501078054755
+fraction_Ce,0.0592495901926907
+unit_cell_volume,-0.05886219135172332
+magpie_MagpieData mean NdValence,0.05846331041756778
+fraction_Co,-0.057522172339752715
+magpie_MagpieData mode NsValence,-0.057495204387675816
+fraction_Ca,0.05700303807864021
+fraction_Fe,-0.05660276704839103
+magpie_MagpieData range CovalentRadius,-0.05519193278318005
+fraction_Ba,0.055032093958842856
+fraction_Hf,-0.054611463148185775
+magpie_MagpieData avg_dev GSvolume_pa,0.05267173874152812
+fraction_U,-0.05248761585537344
+magpie_MagpieData minimum Column,0.05158733954497654
+fraction_Nb,-0.051579096394987665
+spacegroup_number,0.04969338705801301
+magpie_MagpieData avg_dev Row,0.04910777567185697
+magpie_MagpieData range MendeleevNumber,-0.04792146347630427
+fraction_Sr,-0.04775989285205178
+magpie_MagpieData minimum NdValence,0.047210015814999014
+magpie_MagpieData avg_dev GSbandgap,-0.04674033399624284
+fraction_Bi,0.04663966991458283
+fraction_Na,0.046422512907128025
+fraction_Ho,0.046345781217535166
+fraction_Cr,-0.04597554541909344
+magpie_MagpieData avg_dev Electronegativity,-0.045107104068671446
+magpie_MagpieData range AtomicWeight,0.04508441862153708
+nearest_neighbor_distance_min,0.04498703362996456
+magpie_MagpieData maximum SpaceGroupNumber,0.04473851436675073
+fraction_Mn,-0.04417751049402385
+fraction_Tm,-0.04358332991820149
+fraction_Sm,0.043534497303836156
+fraction_Ag,0.04192797988000149
+magpie_MagpieData range Number,0.04103008370394952
+fraction_As,0.04062729040222475
+magpie_MagpieData avg_dev NsUnfilled,0.04027805004769513
+fraction_Dy,-0.0402506740803355
+magpie_MagpieData minimum NValence,0.040112137834644346
+fraction_Pb,0.039002547231341445
+magpie_MagpieData avg_dev NsValence,0.0387317047016379
+fraction_S,-0.03701327172045894
+fraction_Er,-0.03617977951512065
+magpie_MagpieData maximum NdValence,0.035286561003499174
+fraction_Ta,-0.03441426133134549
+magpie_MagpieData mode NsUnfilled,0.03324657627385901
+fraction_B,-0.03317899246202924
+fraction_I,-0.03290528079516762
+magpie_MagpieData minimum GSbandgap,-0.032457073416268134
+fraction_Kr,0.03225038490301405
+fraction_Pr,-0.031510584998060885
+fraction_Se,-0.03056198886931009
+magpie_MagpieData maximum CovalentRadius,0.030302165290717945
+magpie_MagpieData minimum NpValence,0.02989901092197097
+fraction_Mo,-0.029892398959282324
+magpie_MagpieData range NsValence,0.02876543284646554
+magpie_MagpieData minimum NsValence,-0.028765432846465523
+fraction_Pd,0.02844945753623587
+magpie_MagpieData mode NdValence,0.028121103078331072
+fraction_Np,-0.02645855340679067
+fraction_Te,-0.02559261355488428
+fraction_Th,-0.025334915185455775
+magpie_MagpieData avg_dev CovalentRadius,0.025180101030711326
+nearest_neighbor_distance_mean,0.023805802240640293
+magpie_MagpieData minimum Electronegativity,-0.023753599553196024
+magpie_MagpieData avg_dev NdValence,0.023169458217814406
+fraction_C,0.022937686410782355
+b_over_a,0.022307341493968017
+fraction_Re,-0.021988766899574148
+nearest_neighbor_distance_max,-0.02064778599501185
+magpie_MagpieData maximum NsUnfilled,0.02025213917430545
+magpie_MagpieData range NsUnfilled,0.02025213917430545
+magpie_MagpieData range Row,-0.018681344446474835
+magpie_MagpieData mean NfUnfilled,0.017585003850474068
+fraction_Mg,-0.017274421215016388
+magpie_MagpieData mean NUnfilled,0.016869156910226286
+fraction_Pu,-0.01604615933199713
+fraction_Ru,-0.015929512173378655
+magpie_MagpieData range NpUnfilled,0.015531047233408512
+fraction_Tb,0.014068161858490505
+magpie_MagpieData minimum MendeleevNumber,-0.01293176406518661
+fraction_Sn,0.01275609456190514
+magpie_MagpieData range GSvolume_pa,0.011624269652863773
+fraction_Tc,-0.011490949243047643
+magpie_MagpieData maximum NfUnfilled,-0.011422988712623624
+magpie_MagpieData range NfUnfilled,-0.011422988712623624
+fraction_Y,-0.010455352678883515
+fraction_Ni,0.009460021625260788
+fraction_Ir,0.007820624217358955
+magpie_MagpieData range NdValence,-0.007714993064322376
+fraction_Pt,0.007131799283245276
+magpie_MagpieData mode NValence,0.006419426815133502
+volume_per_atom,0.006221320705486595
+fraction_P,0.005538196576577796
+fraction_Lu,0.005141175700344732
+fraction_Ga,0.004956672652727888
+fraction_Si,0.004809052980993609
+fraction_Sc,0.00474722528964552
+magpie_MagpieData avg_dev MendeleevNumber,-0.004487622899621458
+fraction_F,0.004093803951134192
+fraction_Rh,0.0036016833353005634
+fraction_Tl,-0.003108254218970453
+magpie_MagpieData avg_dev NfUnfilled,-0.0027197601693290546
+fraction_Cu,0.001987442974695014
+fraction_Zn,-0.0015004983333528903
+fraction_Zr,0.00111371963878044
+fraction_In,-0.0006130751809533458
+magpie_MagpieData maximum NsValence,
+magpie_MagpieData minimum NsUnfilled,
+magpie_MagpieData minimum NdUnfilled,
+magpie_MagpieData minimum NfUnfilled,
+magpie_MagpieData minimum GSmagmom,
