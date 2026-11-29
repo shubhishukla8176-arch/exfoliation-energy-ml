@@ -44,7 +44,7 @@ python scripts/predict.py --output predictions.csv
 
 1. Put the data in Google Drive as `MyDrive/MASC520_Project`, or change `project_folder` in each notebook.
 2. Open the notebooks in Google Colab and run them in numeric order. See `notebooks/README.md`.
-3. Or open `notebooks/00_run_all_in_colab.ipynb`, which runs notebooks 06 to 10 in order (set `FULL_REBUILD = True` for 01 to 10), copies the newest results to `results_latest/` in Drive and compares them with the report.
+3. Or open `notebooks/00_run_all_in_colab.ipynb`, which runs notebooks 09 and 10 by default (set `ONLY_STEPS = None` for 06 to 10, or `FULL_REBUILD = True` with `ONLY_STEPS = None` for 01 to 10), copies the newest results to `results_latest/` in Drive and compares them with the report.
 4. Package versions used are in `requirements.txt`.
 
 The runner expects the Drive folder to hold the notebooks in `notebooks/` and the data and result folders at the top level, which is how the notebooks read and write them.
