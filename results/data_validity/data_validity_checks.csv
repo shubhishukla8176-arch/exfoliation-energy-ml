@@ -1,0 +1,52 @@
+id,area,check,result,status
+C01,Integrity,SHA-256 of every data file matches CHECKSUMS.sha256,5 of 5 match,PASS
+C02,Integrity,Model-ready tables match hashes recorded in run_config.json,3 of 3 match,PASS
+C03,Integrity,Raw JSON hash matches run_config.json,match,PASS
+C04,Completeness,Labeled records in raw JSON,813,PASS
+C05,Completeness,"Missing JID, structure or target","0, 0, 0",PASS
+C06,Completeness,Duplicate JIDs,0,PASS
+C07,Alignment,"Identical JID set in raw, metadata, 3 model tables, split and group files",identical,PASS
+C08,Alignment,Row order identical across the three model-ready tables,True,PASS
+C09,Target,Target in metadata table equals raw label,max abs difference 0.00e+00,PASS
+C10,Target,Target in composition table equals raw label,max abs difference 1.14e-13,PASS
+C11,Target,Target in structure table equals raw label,max abs difference 1.14e-13,PASS
+C12,Target,Target in combined table equals raw label,max abs difference 1.14e-13,PASS
+C13,Target,Finite values,813 of 813,PASS
+C14,Target,Range (meV/atom),0.03 to 948.93,PASS
+C15,Target,Negative values,0,PASS
+C16,Target,Skewness (Fisher) and excess kurtosis,"4.00, 19.99",PASS
+C17,Target,"Upper outliers by 1.5 IQR rule (kept, not removed)",95 records above 182.3 meV/atom,PASS
+C18,Target,Records below 1 meV/atom (near-zero labels),2,PASS
+C19,Structure,Lattice finite and non singular,813 of 813,PASS
+C20,Structure,Element list length equals number of coordinates,813 of 813,PASS
+C21,Structure,Atom count range,2 to 44 (median 7),PASS
+C22,Structure,Volume per atom range (A^3/atom),7.5 to 78.9,PASS
+C23,Structure,Smallest periodic-image-aware interatomic distance (A),0.970,PASS
+C24,Structure,Structures with a distance below 1.0 A (all are O-H bonds of hydroxides),"17 (shortest 0.970 A, physical O-H)",PASS
+C25,Structure,"Shortest distance in structures without hydrogen (A, C-N triple bond scale is about 1.15)",1.164,PASS
+C26,Descriptors,"composition table, input columns, missing cells, infinite cells","216, 0, 0",PASS
+C27,Descriptors,"composition table, constant columns (removed inside the pipeline)",5,PASS
+C28,Descriptors,"structure table, input columns, missing cells, infinite cells","22, 0, 0",PASS
+C29,Descriptors,"structure table, constant columns (removed inside the pipeline)",0,PASS
+C30,Descriptors,"combined table, input columns, missing cells, infinite cells","238, 0, 0",PASS
+C31,Descriptors,"combined table, constant columns (removed inside the pipeline)",5,PASS
+C32,Descriptors,Exact duplicate structure columns in the stored table (dropped before modeling),weighted_coordination_mean,PASS
+C33,Descriptors,"Inputs after dropping the duplicate, structure then combined",21 and 237,PASS
+C34,Descriptors,Combined table = composition inputs + structure inputs,238 inputs vs 216 + 22,PASS
+C35,Descriptors,Elemental fractions sum to 1 per material,max deviation 5.6e-16,PASS
+C36,Groups,Independent rebuild of composition groups agrees with stored groups,100.0 percent,PASS
+C37,Groups,Number of reduced compositions,724,PASS
+C38,Groups,Groups holding more than one material,62 (largest 6),PASS
+C39,Groups,Median target range within a shared composition (meV/atom),12.4 (max 412.8),PASS
+C40,Groups,Within-group variance share of total variance (multi member groups),19 percent,PASS
+C41,Split,Train / test sizes,651 / 162,PASS
+C42,Split,Train / test group counts,579 / 145,PASS
+C43,Split,Composition groups shared by train and test,0,PASS
+C44,Split,Training materials with a CV fold / test materials with a CV fold,651 of 651 / 0 of 162,PASS
+C45,Split,Composition groups spanning more than one CV fold,0,PASS
+C46,Split,CV fold sizes,"131, 130, 130, 130, 130",PASS
+C47,Split,"KS test, train vs test target distribution","D = 0.108, p = 0.09",PASS
+C48,Split,Target mean train / test (meV/atom),109.5 / 116.9,PASS
+C49,Split,"Dimensionality mix, train vs test (chi-square)",p = 0.82,PASS
+C50,Metadata,Type label values,bulk,PASS
+C51,Metadata,Median target by dimensionality (meV/atom),"0D-bulk 95.8, 1D-bulk 101.5, 2D-bulk 73.9, 3D-bulk 188.5, intercalated ion 100.1",PASS

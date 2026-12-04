@@ -1,0 +1,6 @@
+dimensionality,count,median,mean,max
+0D-bulk,40,95.79,108.8,388.01
+1D-bulk,33,101.54,120.92,278.16
+2D-bulk,555,73.91,85.18,948.93
+3D-bulk,68,188.5,266.05,946.44
+intercalated ion,117,100.07,141.1,582.88

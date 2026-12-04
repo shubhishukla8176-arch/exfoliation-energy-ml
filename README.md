@@ -27,8 +27,9 @@ data/        Raw JARVIS data and the model-ready tables, with checksums
 models/      Selected pipeline (combined XGBoost)
 results/     Grouped validation, interpretation and EDA tables
 figures/     Plots saved by the notebooks
-scripts/     Predict with the saved model
-report/      Final report (PDF)
+scripts/     Predict with the saved model and validate the data
+docs/        Data validity documentation
+report/      Final report and supplementary data validity PDF
 ```
 
 ## Quick start
@@ -54,6 +55,16 @@ Plot colours can differ between Colab versions. The numbers do not change.
 ## Data
 
 JARVIS-DFT `dft_3d` from NIST, field `exfoliation_energy` in meV/atom. Details and file hashes are in `data/README.md`.
+
+## Data validity
+
+51 automated checks cover file integrity, completeness, target consistency, periodic-image-aware structure plausibility, descriptor tables, composition grouping and train and test leakage. All 51 pass and no record was removed. The checks do not recompute DFT labels.
+
+```
+python scripts/validate_data.py
+```
+
+Main findings. No composition group appears on both sides of the split. The train and test target distributions are close but not identical (KS p = 0.09). Sixty-two compositions repeat with different structures and their targets can differ by up to 412.8 meV/atom, which supports using a grouped split. Full write-up in [`docs/DATA_VALIDITY.md`](docs/DATA_VALIDITY.md) and the supplementary PDF [`report/Supplementary_Data_Validity.pdf`](report/Supplementary_Data_Validity.pdf). Outputs are in `results/data_validity/`.
 
 ## Acknowledgement
 

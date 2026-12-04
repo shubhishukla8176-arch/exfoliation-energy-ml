@@ -1,0 +1,6 @@
+dimensionality,test,train
+0D-bulk,9,31
+1D-bulk,6,27
+2D-bulk,105,450
+3D-bulk,16,52
+intercalated ion,26,91
